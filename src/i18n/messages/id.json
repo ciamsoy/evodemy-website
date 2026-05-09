@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "about": "Tentang",
+    "services": "Layanan",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "sentences": [
+      "Hi, Kami Evodemy.",
+      "Kami Cinta Entrepreneurs.",
+      "Kami adalah Entrepreneurs.",
+      "Kami bantu Anda menjadi Entrepreneur yang lebih baik."
+    ]
+  },
+  "about": {
+    "title": "Tentang Evodemy",
+    "description1": "Evodemy adalah agensi digital advertising yang berdomisili di Surabaya. Kami membantu para entrepreneurs mengembangkan bisnis mereka melalui penempatan iklan strategis di Meta, TikTok, Google, dan marketplace terkemuka seperti Tokopedia dan Shopee.",
+    "description2": "Dengan keahlian yang dibangun sejak 2014, kami fokus pada hal yang penting: membawa brand Anda ke hadapan audience yang tepat, mendorong penjualan nyata, dan memastikan setiap rupiah iklan Anda bekerja maksimal."
+  },
+  "services": {
+    "meta": {
+      "title": "Meta Ads",
+      "description": "Jangkau pelanggan Anda di tempat mereka scroll. Kami menjalankan kampanye tertarget di Instagram dan Facebook — mulai dari carousel ads hingga Stories, Lead Ads hingga Direct Message campaigns. Terbaik untuk brand yang ingin membangun awareness dan meningkatkan engagement.",
+      "budget": "Mulai dari Rp 3.500.000/bulan per kota"
+    },
+    "tiktok": {
+      "title": "TikTok Ads",
+      "description": "Manfaatkan jangkauan luas TikTok — mulai dari social networking dan search hingga marketplace dan live shopping. Kami mengurus semuanya: iklan Community Interaction, iklan TikTok Shop, keyword research, strategi konten, dan optimasi SEO di dalam platform.",
+      "budget": "Mulai dari Rp 6.000.000/bulan"
+    },
+    "google": {
+      "title": "Google Ads",
+      "description": "Tampil saat pelanggan mencari Anda. Kami menjalankan Google Search Ads untuk menangkap traffic berintent tinggi, dan iklan Google Maps untuk mendatangkan pengunjung ke lokasi fisik Anda. Sempurna untuk bisnis yang memiliki website atau toko fisik.",
+      "budget": "Mulai dari Rp 4.500.000/bulan"
+    },
+    "marketplace": {
+      "title": "Marketplace Ads",
+      "description": "Tingkatkan visibilitas toko Anda di Tokopedia dan Shopee. Kami mengoptimasi iklan toko dan iklan produk Anda agar tampil di hasil pencarian untuk keyword yang penting bagi bisnis Anda.",
+      "budget": "Mulai dari Rp 3.000.000/bulan per platform"
+    }
+  },
+  "cta": {
+    "title": "Siap mengembangkan bisnis Anda?",
+    "description": "Mari diskusikan strategi iklan khusus yang disesuaikan dengan brand dan budget Anda. Hubungi kami — kami senang mendengar dari Anda.",
+    "button": "Hubungi Kami",
+    "whatsapp": "WhatsApp"
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "subtitle": "Punya pertanyaan atau siap mulai beriklan? Isi form di bawah dan kami akan melanjutkan percakapan melalui WhatsApp.",
+    "name": "Nama",
+    "email": "Email",
+    "phone": "Telepon",
+    "message": "Pesan",
+    "send": "Kirim via WhatsApp",
+    "namePlaceholder": "Nama Anda",
+    "emailPlaceholder": "email@anda.com",
+    "phonePlaceholder": "Nomor telepon Anda",
+    "messagePlaceholder": "Ceritakan tentang bisnis dan tujuan iklan Anda..."
+  },
+  "aboutPage": {
+    "title": "Selamat Datang di Evodemy",
+    "p1": "Evodemy lahir di 1-Jan-2018, sebagai mimpi dari para pendirinya untuk membantu para entrepreneurs lain membangun bisnis mereka. Dimulai dari menawarkan online course, di saat sebelum pandemi, sampai kepada offline course dan juga jasa consulting.",
+    "p2": "Saat ini, Evodemy mencoba membantu para entrepreneurs untuk mengembangkan bisnis mereka melalui digital advertising, di berbagai digital platforms, seperti Meta (Facebook dan Instagram), TikTok, Google, serta marketplaces seperti Tokopedia dan Shopee.",
+    "p3": "Kami menawarkan keahlian ini, yang sudah dibentuk sejak tahun 2014, untuk membantu para entrepreneurs mengalokasikan budget advertising mereka secara optimal. Sebagai rules of thumb, kami menyarankan hanya bisnis yang sudah mencapai omzet minimum Rp 300,000,000 sebulan untuk mulai beriklan.",
+    "p4": "Menurut kami, advertising adalah kunci bagi para entrepreneurs untuk masuk ke tahapan berikutnya dalam bisnis, yaitu scale up. Di tahapan ini, sangat penting bagi sebuah bisnis untuk tetap ada di top-of-mind para customers, dan tumbuh dengan cara-cara yang lebih dari sekadar organik."
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi.",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp"
+  }
+}

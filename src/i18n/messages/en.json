@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "sentences": [
+      "Hi, We are Evodemy.",
+      "We Love Entrepreneurs.",
+      "We are Entrepreneurs.",
+      "We help you be a better Entrepreneur."
+    ]
+  },
+  "about": {
+    "title": "About Evodemy",
+    "description1": "Evodemy is a digital advertising agency based in Surabaya. We help entrepreneurs grow their businesses through strategic ad placement across Meta, TikTok, Google, and leading marketplaces like Tokopedia and Shopee.",
+    "description2": "With expertise built since 2014, we focus on what matters: getting your brand in front of the right audience, driving real sales, and making every advertising rupiah count."
+  },
+  "services": {
+    "meta": {
+      "title": "Meta Ads",
+      "description": "Reach your customers where they scroll. We run targeted campaigns across Instagram and Facebook — from carousel ads to Stories, Lead Ads to Direct Message campaigns. Best for brands looking to build awareness and drive engagement.",
+      "budget": "Starting from Rp 3,500,000/month per city"
+    },
+    "tiktok": {
+      "title": "TikTok Ads",
+      "description": "Tap into TikTok's massive reach — from social networking and search to marketplace and live shopping. We handle everything: Community Interaction ads, TikTok Shop ads, keyword research, content strategy, and SEO optimization within the platform.",
+      "budget": "Starting from Rp 6,000,000/month"
+    },
+    "google": {
+      "title": "Google Ads",
+      "description": "Show up when customers search for you. We run Google Search Ads to capture high-intent traffic, and Google Maps ads to drive foot traffic to your physical location. Perfect for businesses with websites or storefronts.",
+      "budget": "Starting from Rp 4,500,000/month"
+    },
+    "marketplace": {
+      "title": "Marketplace Ads",
+      "description": "Boost your store visibility on Tokopedia and Shopee. We optimize your store ads and product ads to appear in search results for the keywords that matter to your business.",
+      "budget": "Starting from Rp 3,000,000/month per platform"
+    }
+  },
+  "cta": {
+    "title": "Ready to grow your business?",
+    "description": "Let's discuss a custom advertising strategy tailored to your brand and budget. Reach out — we'd love to hear from you.",
+    "button": "Contact Us",
+    "whatsapp": "WhatsApp"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have a question or ready to start advertising? Fill out the form below and we'll continue the conversation on WhatsApp.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send via WhatsApp",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "your@email.com",
+    "phonePlaceholder": "Your phone number",
+    "messagePlaceholder": "Tell us about your business and advertising goals..."
+  },
+  "aboutPage": {
+    "title": "Welcome to Evodemy",
+    "p1": "Evodemy was born on January 1, 2018, from a dream to help fellow entrepreneurs build their businesses. We started by offering online courses, offline workshops, and consulting services. Over time, we evolved — shifting into digital marketing and ultimately specializing in digital advertising.",
+    "p2": "Today, we help entrepreneurs grow through strategic digital advertising across Meta (Facebook & Instagram), TikTok, Google, and marketplaces like Tokopedia and Shopee. In a world where organic reach keeps shrinking, paid advertising is the key for businesses ready to scale up.",
+    "p3": "Our expertise has been honed since 2014. As a rule of thumb, we recommend digital advertising for businesses with a monthly revenue of at least Rp 300,000,000. For businesses still growing toward that milestone, we suggest alternatives like influencer partnerships or organic content marketing first.",
+    "p4": "We believe advertising is the key for entrepreneurs to reach their next stage: scale. At this point, staying top-of-mind with customers and growing beyond organic reach requires reaching tens of thousands of potential customers — and that's exactly what we do."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp"
+  }
+}
