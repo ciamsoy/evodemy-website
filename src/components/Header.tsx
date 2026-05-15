@@ -48,9 +48,9 @@ export default function Header() {
           <Image
             src={useDarkText ? "/images/logo.png" : "/images/logo-white.png"}
             alt="Evodemy"
-            width={160}
-            height={40}
-            className="h-8 w-auto"
+            width={240}
+            height={82}
+            className="h-10 md:h-12 w-auto"
             priority
           />
         </Link>
@@ -73,7 +73,7 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <LanguageToggle />
+          <LanguageToggle darkText={useDarkText} />
         </nav>
 
         <button
@@ -116,7 +116,7 @@ export default function Header() {
                 {link.label}
               </Link>
             ))}
-            <LanguageToggle />
+            <LanguageToggle darkText />
           </nav>
         </div>
       )}

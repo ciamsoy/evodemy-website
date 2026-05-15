@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import Image from "next/image";
+import Character from "@/components/Character";
 
 export default async function AboutPage({
   params,
@@ -20,17 +21,8 @@ function AboutContent() {
     <>
       <section className="relative bg-purple pt-32 pb-20 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="flex justify-center">
-            <div className="relative w-72 h-80 md:w-96 md:h-[440px]">
-              <Image
-                src="/images/character.png"
-                alt="Evodemy character"
-                fill
-                sizes="(max-width: 768px) 288px, 384px"
-                className="object-contain"
-                priority
-              />
-            </div>
+          <div className="flex justify-center items-end max-h-[350px] overflow-hidden">
+            <Character pose="coffee" showIcons className="w-48 md:w-56" iconColor="text-white/10" />
           </div>
           <div>
             <h1 className="text-4xl sm:text-5xl font-bold text-white font-[var(--font-nunito)]">

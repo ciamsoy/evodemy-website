@@ -13,7 +13,7 @@ export default function HeroPhoto() {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('/images/hero-bg.jpg')" }}
       />
-      <div className="absolute inset-0 bg-gradient-to-br from-purple/85 to-purple-dark/90" />
+      <div className="absolute inset-0 bg-gradient-to-br from-purple/50 to-purple-dark/60" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 py-32 w-full">
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white font-[var(--font-nunito)] leading-tight min-h-[1.2em]">

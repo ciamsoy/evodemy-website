@@ -12,9 +12,9 @@ export default function Footer() {
             <Image
               src="/images/logo-white.png"
               alt="Evodemy"
-              width={140}
-              height={35}
-              className="h-8 w-auto"
+              width={240}
+              height={82}
+              className="w-40"
             />
             <p className="text-sm text-white/50 max-w-xs">
               Digital Advertising Agency — Surabaya, Indonesia

@@ -1,14 +1,16 @@
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import { Link } from "@/i18n/navigation";
+import Character from "./Character";
+import FloatingIcons from "./FloatingIcons";
 
 export default function CTASection() {
   const t = useTranslations("cta");
 
   return (
-    <section className="relative py-24 bg-gradient-to-br from-gold/90 to-gold overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div className="flex flex-col gap-6">
+    <section className="relative py-16 lg:py-0 bg-gradient-to-br from-gold/90 to-gold overflow-hidden">
+      <FloatingIcons className="text-dark/20" />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
+        <div className="flex flex-col gap-6 py-8 lg:py-20 reveal">
           <h2 className="text-3xl sm:text-4xl font-bold text-dark font-[var(--font-nunito)]">
             {t("title")}
           </h2>
@@ -35,20 +37,10 @@ export default function CTASection() {
               {t("whatsapp")}
             </a>
           </div>
-          <p className="text-sm text-dark/50">
-            WhatsApp: +62 821-2221-1935
-          </p>
         </div>
 
-        <div className="flex justify-center lg:justify-end">
-          <div className="relative w-64 h-80 md:w-80 md:h-96">
-            <Image
-              src="/images/character-footer.png"
-              alt="Evodemy character"
-              fill
-              className="object-contain"
-            />
-          </div>
+        <div className="hidden lg:flex justify-end items-end">
+          <Character pose="standing" className="w-64" />
         </div>
       </div>
     </section>

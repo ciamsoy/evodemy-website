@@ -1,16 +1,15 @@
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import Character from "./Character";
+import FloatingIcons from "./FloatingIcons";
 
 export default function AboutSection() {
   const t = useTranslations("about");
 
   return (
-    <section id="about" className="relative py-24 bg-white overflow-hidden">
-      {/* Angled gold accent divider at top */}
-      <div className="absolute top-0 left-0 right-0 h-24 bg-gold -skew-y-2 -translate-y-12" />
-
-      <div className="relative max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div>
+    <section id="about" className="relative py-24 lg:py-0 bg-offwhite overflow-hidden">
+      <FloatingIcons className="text-purple/30" />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
+        <div className="flex flex-col gap-6 py-8 lg:py-20 reveal">
           <p className="text-sm font-semibold uppercase tracking-widest text-gold mb-4">
             {t("title")}
           </p>
@@ -26,15 +25,8 @@ export default function AboutSection() {
           </p>
         </div>
 
-        <div className="flex justify-center lg:justify-end">
-          <div className="relative w-64 h-80 md:w-80 md:h-96">
-            <Image
-              src="/images/character.png"
-              alt="Evodemy character illustration"
-              fill
-              className="object-contain"
-            />
-          </div>
+        <div className="hidden lg:flex justify-end items-end">
+          <Character pose="coffee" className="w-64" />
         </div>
       </div>
     </section>

@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import TypewriterText from "./TypewriterText";
-import CharacterIllustration from "./CharacterIllustration";
+import Character from "./Character";
 
 export default function HeroIllustrative() {
   useEffect(() => {
@@ -54,8 +54,8 @@ export default function HeroIllustrative() {
           </div>
         </div>
 
-        <div className="flex justify-center lg:justify-end">
-          <CharacterIllustration />
+        <div className="flex justify-center lg:justify-end items-end max-h-[500px] overflow-hidden">
+          <Character pose="coffee" showIcons className="w-56 md:w-64 lg:w-72" />
         </div>
       </div>
     </section>
