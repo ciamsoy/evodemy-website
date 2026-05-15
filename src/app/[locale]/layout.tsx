@@ -5,6 +5,7 @@ import { Inter, Nunito } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -39,6 +40,7 @@ export default async function LocaleLayout({
     <html lang={locale} className={`${inter.variable} ${nunito.variable}`}>
       <body className="min-h-screen flex flex-col bg-white text-dark font-[var(--font-inter)] antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <ScrollReveal />
           <Header />
           <main className="flex-1">{children}</main>
           <Footer />
