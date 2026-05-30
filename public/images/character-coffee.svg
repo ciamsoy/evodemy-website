@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="920 55 290 600" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="924 55 298 600" fill="none">
 <style>
   @keyframes headBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
   @keyframes armWave { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-3deg); } }

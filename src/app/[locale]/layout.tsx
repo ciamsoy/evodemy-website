@@ -2,10 +2,12 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Inter, Nunito } from "next/font/google";
+import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import JsonLd from "@/components/JsonLd";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -19,6 +21,29 @@ const nunito = Nunito({
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const baseUrl = "https://evodemy.com";
+  return {
+    alternates: {
+      canonical: `${baseUrl}/${locale}`,
+      languages: {
+        en: `${baseUrl}/en`,
+        id: `${baseUrl}/id`,
+      },
+    },
+    openGraph: {
+      locale: locale === "id" ? "id_ID" : "en_US",
+      alternateLocale: locale === "id" ? "en_US" : "id_ID",
+      url: `${baseUrl}/${locale}`,
+    },
+  };
 }
 
 export default async function LocaleLayout({
@@ -38,6 +63,9 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={`${inter.variable} ${nunito.variable}`}>
+      <head>
+        <JsonLd />
+      </head>
       <body className="min-h-screen flex flex-col bg-white text-dark font-[var(--font-inter)] antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <ScrollReveal />

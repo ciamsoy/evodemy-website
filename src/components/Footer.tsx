@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import Image from "next/image";
 
 export default function Footer() {
@@ -19,6 +20,11 @@ export default function Footer() {
             <p className="text-sm text-white/50 max-w-xs">
               Digital Advertising Agency — Surabaya, Indonesia
             </p>
+            <address className="not-italic text-sm text-white/40 leading-relaxed max-w-xs">
+              Jl. Imam Bonjol No.27, DR. Soetomo,<br />
+              Kec. Tegalsari, Surabaya,<br />
+              Jawa Timur 60264
+            </address>
           </div>
 
           <div className="flex flex-col gap-2 text-sm">
@@ -41,8 +47,11 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-white/10 text-center text-sm text-white/40">
-          &copy; {new Date().getFullYear()} Evodemy. {t("rights")}
+        <div className="mt-8 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-white/40">
+          <span>&copy; {new Date().getFullYear()} Evodemy. {t("rights")}</span>
+          <Link href="/privacy-policy" className="hover:text-white/70 transition-colors">
+            {t("privacy")}
+          </Link>
         </div>
       </div>
     </footer>

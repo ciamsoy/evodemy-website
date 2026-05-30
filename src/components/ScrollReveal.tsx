@@ -17,23 +17,42 @@ import { useEffect } from "react";
  */
 export default function ScrollReveal() {
   useEffect(() => {
+    const activate = (el: Element) => {
+      el.classList.add("visible");
+      observer.unobserve(el);
+    };
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target); // animate once
-          }
+          if (entry.isIntersecting) activate(entry.target);
         });
       },
-      { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px -20px 0px" }
     );
 
-    document
-      .querySelectorAll(".reveal, .reveal-stagger")
-      .forEach((el) => observer.observe(el));
+    // Observe all elements — IntersectionObserver handles scroll-triggered reveals.
+    document.querySelectorAll(".reveal, .reveal-stagger").forEach((el) => {
+      observer.observe(el);
+    });
 
-    return () => observer.disconnect();
+    // Also do a direct viewport check for elements already on screen.
+    // Falls back to resize event for environments where innerHeight starts at 0.
+    const checkInViewport = () => {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      if (!vh) return;
+      document.querySelectorAll(".reveal:not(.visible), .reveal-stagger:not(.visible)").forEach((el) => {
+        if (el.getBoundingClientRect().top < vh) activate(el);
+      });
+    };
+
+    checkInViewport();
+    window.addEventListener("resize", checkInViewport, { once: true });
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", checkInViewport);
+    };
   }, []);
 
   return null; // no DOM output

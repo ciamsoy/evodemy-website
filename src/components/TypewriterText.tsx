@@ -23,20 +23,20 @@ export default function TypewriterText({
     const currentSentence = sentences[currentIndex];
 
     if (!isDeleting) {
-      setDisplayText(currentSentence.slice(0, displayText.length + 1));
-
+      // Done typing — pause then start deleting
       if (displayText.length === currentSentence.length) {
         setTimeout(() => setIsDeleting(true), pauseDuration);
         return;
       }
+      setDisplayText(currentSentence.slice(0, displayText.length + 1));
     } else {
-      setDisplayText(currentSentence.slice(0, displayText.length - 1));
-
+      // Done deleting — move to next sentence
       if (displayText.length === 0) {
         setIsDeleting(false);
         setCurrentIndex((prev) => (prev + 1) % sentences.length);
         return;
       }
+      setDisplayText(currentSentence.slice(0, displayText.length - 1));
     }
   }, [currentIndex, displayText, isDeleting, sentences, pauseDuration]);
 

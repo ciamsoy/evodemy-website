@@ -67,9 +67,51 @@
     "p3": "Kami menawarkan keahlian ini, yang sudah dibentuk sejak tahun 2014, untuk membantu para entrepreneurs mengalokasikan budget advertising mereka secara optimal. Sebagai rules of thumb, kami menyarankan hanya bisnis yang sudah mencapai omzet minimum Rp 300,000,000 sebulan untuk mulai beriklan.",
     "p4": "Menurut kami, advertising adalah kunci bagi para entrepreneurs untuk masuk ke tahapan berikutnya dalam bisnis, yaitu scale up. Di tahapan ini, sangat penting bagi sebuah bisnis untuk tetap ada di top-of-mind para customers, dan tumbuh dengan cara-cara yang lebih dari sekadar organik."
   },
+  "privacyPolicy": {
+    "title": "Kebijakan Privasi",
+    "lastUpdated": "Terakhir diperbarui: 29 Mei 2026",
+    "intro": "Di Evodemy, kami menganggap serius privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda mengunjungi website kami atau menggunakan layanan digital advertising kami.",
+    "informationCollected": {
+      "title": "1. Informasi yang Kami Kumpulkan",
+      "body": "Kami dapat mengumpulkan informasi pribadi yang Anda berikan secara sukarela, seperti nama, alamat email, nomor telepon, dan detail bisnis Anda saat mengisi formulir kontak atau menanyakan layanan kami. Kami juga mengumpulkan data non-pribadi secara otomatis, termasuk alamat IP, jenis browser, halaman yang dikunjungi, dan durasi kunjungan melalui cookies dan teknologi serupa."
+    },
+    "howWeUse": {
+      "title": "2. Bagaimana Kami Menggunakan Informasi Anda",
+      "body": "Kami menggunakan informasi yang dikumpulkan untuk merespons pertanyaan Anda dan menyediakan layanan digital advertising kami, berkomunikasi dengan Anda melalui WhatsApp atau email terkait kampanye iklan Anda, meningkatkan dan mempersonalisasi pengalaman Anda di website kami, mengirimkan pembaruan tentang layanan kami (hanya dengan persetujuan Anda), dan memenuhi kewajiban hukum yang berlaku."
+    },
+    "dataSharing": {
+      "title": "3. Berbagi Data",
+      "body": "Kami tidak menjual, menyewakan, atau memperdagangkan informasi pribadi Anda kepada pihak ketiga. Kami dapat berbagi data Anda dengan penyedia layanan terpercaya (seperti Meta, Google, TikTok, Tokopedia, dan Shopee) hanya sejauh yang diperlukan untuk menjalankan kampanye iklan Anda. Platform-platform ini memiliki kebijakan privasi masing-masing dan kami mendorong Anda untuk membacanya."
+    },
+    "cookies": {
+      "title": "4. Cookies",
+      "body": "Website kami menggunakan cookies untuk meningkatkan pengalaman browsing Anda, menganalisis traffic, dan memahami cara pengunjung berinteraksi dengan konten kami. Anda dapat mengontrol pengaturan cookies melalui preferensi browser Anda. Menonaktifkan cookies dapat mempengaruhi beberapa fitur website kami."
+    },
+    "dataRetention": {
+      "title": "5. Penyimpanan Data",
+      "body": "Kami menyimpan informasi pribadi Anda selama diperlukan untuk menyediakan layanan kami dan memenuhi kewajiban hukum. Jika Anda meminta penghapusan data, kami akan segera menghapusnya kecuali jika diwajibkan oleh hukum untuk menyimpannya."
+    },
+    "yourRights": {
+      "title": "6. Hak-Hak Anda",
+      "body": "Anda berhak untuk mengakses, mengoreksi, atau menghapus informasi pribadi yang kami miliki tentang Anda. Anda juga dapat menarik persetujuan untuk komunikasi pemasaran kapan saja. Untuk menggunakan hak-hak ini, silakan hubungi kami langsung melalui email atau WhatsApp."
+    },
+    "thirdPartyLinks": {
+      "title": "7. Tautan Pihak Ketiga",
+      "body": "Website kami mungkin berisi tautan ke platform eksternal seperti Instagram, WhatsApp, atau platform periklanan. Kami tidak bertanggung jawab atas praktik privasi situs pihak ketiga tersebut dan mendorong Anda untuk membaca kebijakan privasi masing-masing."
+    },
+    "changes": {
+      "title": "8. Perubahan Kebijakan Ini",
+      "body": "Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubahan akan tercermin di halaman ini dengan tanggal revisi terbaru. Kami menyarankan Anda untuk meninjau halaman ini secara berkala agar tetap mendapat informasi tentang bagaimana kami melindungi data Anda."
+    },
+    "contact": {
+      "title": "9. Hubungi Kami",
+      "body": "Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini atau cara kami menangani data pribadi Anda, silakan hubungi kami melalui WhatsApp atau kirim email ke hello@evodemy.com. Kami siap membantu."
+    }
+  },
   "footer": {
     "rights": "Hak cipta dilindungi.",
     "instagram": "Instagram",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "privacy": "Kebijakan Privasi"
   }
 }
