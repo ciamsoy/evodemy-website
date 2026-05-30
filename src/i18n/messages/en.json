@@ -20,25 +20,67 @@
   "services": {
     "subtitle": "Our Services",
     "title": "Advertising That Works",
+    "showMore": "Learn more",
+    "showLess": "Show less",
     "meta": {
       "title": "Meta Ads",
-      "description": "Reach your customers where they scroll. We run targeted campaigns across Instagram and Facebook — from carousel ads to Stories, Lead Ads to Direct Message campaigns. Best for brands looking to build awareness and drive engagement.",
-      "budget": "Starting from Rp 3,500,000/month per city"
+      "description": "In Indonesia, **112 million people open WhatsApp every day**. We make sure your ads don't just get seen — they drive **real conversations and sales through WhatsApp**.",
+      "budget": "Minimum ad budget: Rp 20,000/day — depends on number of cities targeted",
+      "detailHeading": "Why WhatsApp, not just likes?",
+      "detail": [
+        "In 2026, **creative determines 56% of Meta ad performance** — not targeting. The Andromeda algorithm is smart enough to find your audience, as long as your ad material is strong.",
+        "What makes Meta powerful in Indonesia: **Click-to-WhatsApp Ads (CTWA)**. Data shows CTWA delivers **94% higher conversion rates** and **92% lower cost per lead** compared to traditional landing pages. Your customers are more comfortable chatting before buying — we leverage that behavior.",
+        "**Real example:** You run a souvenir business in Surabaya. We run Instagram carousel ads connected directly to your business WhatsApp. Customer clicks, chats, orders — **in minutes**. Plus retargeting for people who visited your profile but haven't bought yet.",
+        "**What we do:** Setup and optimization of Advantage+ Sales Campaigns, CTWA, WhatsApp Flows, retargeting, and **weekly reporting** so you always know how your ads are performing.",
+        "**About ad budget:** Meta's current minimum platform budget is **Rp 20,000/day**. Total budget depends on **how many cities you target** — more cities means a larger budget. Our recommendation: start with one city, prove the results, then scale to others."
+      ]
     },
     "tiktok": {
       "title": "TikTok Ads",
-      "description": "Tap into TikTok's massive reach — from social networking and search to marketplace and live shopping. We handle everything: Community Interaction ads, TikTok Shop ads, keyword research, content strategy, and SEO optimization within the platform.",
-      "budget": "Starting from Rp 6,000,000/month"
+      "description": "TikTok isn't just entertainment — it's a **search engine and marketplace rolled into one**. We help your ads appear everywhere: from feed, to search, to TikTok Shop.",
+      "budget": "Minimum ad budget: Rp 6,000,000/month",
+      "detailHeading": "Entertainment first, sales follow.",
+      "detail": [
+        "On TikTok, ads that feel like regular content are **the most effective**. The **Smart+** algorithm automatically finds the best audience — what matters is that your ad material **doesn't get skipped**.",
+        "**Three TikTok battlegrounds in 2026:**",
+        "**1. Feed Ads** — ads on the For You Page, managed through Smart+ which automatically optimizes targeting, bidding, and placement.",
+        "**2. TikTok Search Ads** — appear when people search for products directly on TikTok (yes, **Gen Z now searches on TikTok, not Google**).",
+        "**3. TikTok Shop + GMV Max** — mandatory for TikTok Shop sellers. GMV Max automatically allocates budget across ads, organic, and affiliate combinations that **generate the most GMV**.",
+        "**Real example:** You sell local skincare. We make sure your ads appear in the right feeds via Smart+, while also showing up in search results for \"affordable vitamin C serum\". If you have a TikTok Shop, **GMV Max handles the rest**.",
+        "**What we do:** Setup and optimization of Smart+ campaigns, TikTok Search Ads, GMV Max for TikTok Shop, and **weekly reporting**.",
+        "**About ad budget:** Minimum **Rp 6,000,000/month** because TikTok has a higher minimum platform spend than Meta."
+      ]
     },
     "google": {
       "title": "Google Ads",
-      "description": "Show up when customers search for you. We run Google Search Ads to capture high-intent traffic, and Google Maps ads to drive foot traffic to your physical location. Perfect for businesses with websites or storefronts.",
-      "budget": "Starting from Rp 4,500,000/month"
+      "description": "Meta and TikTok create desire. **Google captures intent.** When people already know what they're looking for, make sure your business shows up first.",
+      "budget": "Minimum ad budget: Rp 4,500,000/month",
+      "detailHeading": "Capture people who are ready to buy.",
+      "detail": [
+        "Google is different from social platforms: here, customers come **with intent**. They type \"catering service Surabaya\" or \"nearest flower shop\" — and your ad needs to be there.",
+        "**Two main weapons in 2026:**",
+        "**1. AI Max for Search** — Google can now find relevant searches **without manual keyword research**. Its AI matches your ads to search intent, not just exact keywords.",
+        "**2. Performance Max** — one campaign that appears across **Search, Maps, YouTube, Display, and Gmail simultaneously**. 62% of Google Ads clicks now come from PMax.",
+        "**Real example:** You own a dental clinic in Surabaya. Someone Googles \"dental veneer Surabaya price\" — **your ad appears at the top**. They click, see your Maps listing with a 4.9-star rating, and call immediately. That's Google Ads working.",
+        "**What we do:** Setup and optimization of AI Max Search campaigns, Performance Max, **Google Maps ads** for physical businesses, and **weekly reporting**.",
+        "**About ad budget:** Minimum **Rp 4,500,000/month**. Ideal for businesses that already have a **website or physical location** they want customers to visit."
+      ]
     },
     "marketplace": {
       "title": "Marketplace Ads",
-      "description": "Boost your store visibility on Tokopedia and Shopee. We optimize your store ads and product ads to appear in search results for the keywords that matter to your business.",
-      "budget": "Starting from Rp 3,000,000/month per platform"
+      "description": "**Millions of people open Shopee and Tokopedia every day ready to buy.** We make sure they find your products first — not your competitors'.",
+      "budget": "Minimum ad budget: Rp 3,000,000/month per platform",
+      "detailHeading": "Two strategies, one goal: page one.",
+      "detail": [
+        "On marketplaces, there are two types of ads you need to master:",
+        "**1. Search Ads** — appear when buyers type specific keywords. For products with established demand. CPC starts at **Rp 200/click** on Shopee.",
+        "**2. Discovery Ads** — appear in \"Recommendations\" and competitor product pages. For reaching buyers who **don't know your product exists yet**.",
+        "**The common mistake:** New sellers jump straight into bidding wars on popular keywords like \"vitamin C serum\" (**Rp 800-2,000+/click**) and burn through budget with nothing to show. Our strategy: start with **long-tail keywords** that aren't crowded, build sales velocity and reviews, then move up to competitive keywords from a stronger position.",
+        "**Timing matters too:** Shopee traffic peaks at **8-10 AM and 7-10 PM WIB**. We raise bids 15-20% during peak hours and lower them during quiet hours — so your budget **doesn't run out at 3 AM**.",
+        "**Real example:** You sell arabica coffee on Tokopedia. Instead of bidding on \"arabica coffee\" (crowded), we start with **\"gayo arabica coffee 200g\"** (specific, affordable). After reviews and ratings climb, we scale to the main keywords.",
+        "**What we do:** Setup and optimization of Search Ads + Discovery Ads, keyword research & negative keyword management, **bid timing optimization**, ROAS monitoring, and Shopee Live integration strategy.",
+        "**About ad budget:** Minimum **Rp 3,000,000/month per platform** (Shopee or Tokopedia). You can start with **one platform first**, see results, then add the second."
+      ]
     }
   },
   "cta": {

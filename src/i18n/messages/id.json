@@ -20,25 +20,67 @@
   "services": {
     "subtitle": "Layanan Kami",
     "title": "Iklan yang Efektif",
+    "showMore": "Selengkapnya",
+    "showLess": "Sembunyikan",
     "meta": {
       "title": "Meta Ads",
-      "description": "Jangkau pelanggan Anda di tempat mereka scroll. Kami menjalankan kampanye tertarget di Instagram dan Facebook — mulai dari carousel ads hingga Stories, Lead Ads hingga Direct Message campaigns. Terbaik untuk brand yang ingin membangun awareness dan meningkatkan engagement.",
-      "budget": "Mulai dari Rp 3.500.000/bulan per kota"
+      "description": "Di Indonesia, **112 juta orang buka WhatsApp setiap hari**. Kami pastikan iklan Anda tidak sekadar dilihat — tapi langsung menghasilkan **percakapan dan penjualan lewat WhatsApp**.",
+      "budget": "Budget iklan minimum: Rp 20.000/hari — tergantung jumlah kota yang ditarget",
+      "detailHeading": "Kenapa WhatsApp, bukan sekadar likes?",
+      "detail": [
+        "Di 2026, **creative menentukan 56% performa iklan Meta** — bukan targeting. Algoritma Andromeda sudah cukup pintar menemukan audience Anda, selama materi iklan Anda kuat.",
+        "Yang membuat Meta powerful di Indonesia: **Click-to-WhatsApp Ads (CTWA)**. Data menunjukkan CTWA menghasilkan **konversi 94% lebih tinggi** dan **biaya per lead 92% lebih rendah** dibanding landing page tradisional. Pelanggan Anda lebih nyaman chat dulu sebelum beli — kami manfaatkan kebiasaan itu.",
+        "**Contoh nyata:** Anda punya bisnis oleh-oleh di Surabaya. Kami jalankan carousel di Instagram yang langsung terhubung ke WhatsApp bisnis Anda. Pelanggan klik, chat, pesan — **dalam hitungan menit**. Ditambah retargeting ke orang yang sudah pernah kunjungi profil Anda tapi belum beli.",
+        "**Yang kami kerjakan:** Setup dan optimasi Advantage+ Sales Campaigns, CTWA, WhatsApp Flows, retargeting, dan **pelaporan mingguan** agar Anda selalu tahu performa iklan Anda.",
+        "**Tentang budget iklan:** Minimum budget platform Meta saat ini adalah **Rp 20.000/hari**. Total budget tergantung **jumlah kota yang Anda target** — semakin banyak kota, semakin besar budget yang dibutuhkan. Rekomendasi kami: mulai satu kota dulu, buktikan hasilnya, baru scale ke kota lain."
+      ]
     },
     "tiktok": {
       "title": "TikTok Ads",
-      "description": "Manfaatkan jangkauan luas TikTok — mulai dari social networking dan search hingga marketplace dan live shopping. Kami mengurus semuanya: iklan Community Interaction, iklan TikTok Shop, keyword research, strategi konten, dan optimasi SEO di dalam platform.",
-      "budget": "Mulai dari Rp 6.000.000/bulan"
+      "description": "TikTok bukan cuma hiburan — ini **mesin pencari dan marketplace sekaligus**. Kami bantu iklan Anda tampil di semuanya: dari feed, search, sampai TikTok Shop.",
+      "budget": "Budget iklan minimum: Rp 6.000.000/bulan",
+      "detailHeading": "Hiburan dulu, jualan kemudian.",
+      "detail": [
+        "Di TikTok, iklan yang terasa seperti konten biasa justru **paling efektif**. Algoritma **Smart+** otomatis menemukan audience terbaik — yang penting materi iklan Anda **tidak di-skip**.",
+        "**Tiga medan tempur TikTok di 2026:**",
+        "**1. Feed Ads** — iklan di For You Page, dikelola lewat Smart+ yang otomatis optimasi targeting, bidding, dan penempatan.",
+        "**2. TikTok Search Ads** — tampil saat orang cari produk langsung di TikTok (ya, **Gen Z sekarang search di TikTok, bukan Google**).",
+        "**3. TikTok Shop + GMV Max** — wajib untuk seller TikTok Shop. GMV Max otomatis alokasikan budget ke kombinasi iklan, organic, dan affiliate yang **paling menghasilkan GMV**.",
+        "**Contoh nyata:** Anda jual skincare lokal. Kami pastikan iklan Anda muncul di feed yang tepat lewat Smart+, sekaligus tampil di hasil pencarian \"serum vitamin C murah\". Kalau Anda punya TikTok Shop, **GMV Max handle sisanya**.",
+        "**Yang kami kerjakan:** Setup dan optimasi Smart+ campaigns, TikTok Search Ads, GMV Max untuk TikTok Shop, dan **pelaporan mingguan**.",
+        "**Tentang budget iklan:** Minimum **Rp 6.000.000/bulan** karena TikTok memiliki minimum spend platform yang lebih besar dari Meta."
+      ]
     },
     "google": {
       "title": "Google Ads",
-      "description": "Tampil saat pelanggan mencari Anda. Kami menjalankan Google Search Ads untuk menangkap traffic berintent tinggi, dan iklan Google Maps untuk mendatangkan pengunjung ke lokasi fisik Anda. Sempurna untuk bisnis yang memiliki website atau toko fisik.",
-      "budget": "Mulai dari Rp 4.500.000/bulan"
+      "description": "Meta dan TikTok menciptakan keinginan. **Google menangkap niat.** Saat orang sudah tahu apa yang mereka cari, pastikan bisnis Anda yang muncul pertama.",
+      "budget": "Budget iklan minimum: Rp 4.500.000/bulan",
+      "detailHeading": "Tangkap orang yang sudah siap beli.",
+      "detail": [
+        "Google berbeda dari platform sosial: di sini, pelanggan datang **dengan niat**. Mereka ketik \"jasa catering Surabaya\" atau \"toko bunga terdekat\" — dan iklan Anda harus ada di situ.",
+        "**Dua senjata utama di 2026:**",
+        "**1. AI Max for Search** — Google sekarang bisa menemukan pencarian relevan **tanpa harus riset keyword satu per satu**. AI-nya mencocokkan iklan Anda dengan intent pencarian, bukan sekadar kata kunci exact.",
+        "**2. Performance Max** — satu campaign yang tampil di **Search, Maps, YouTube, Display, dan Gmail sekaligus**. 62% klik Google Ads sekarang datang dari PMax.",
+        "**Contoh nyata:** Anda punya klinik gigi di Surabaya. Seseorang Google \"veneer gigi Surabaya harga\" — **iklan Anda muncul di posisi teratas**. Mereka klik, lihat Maps dengan rating 4.9 bintang Anda, dan langsung telepon. Itu Google Ads bekerja.",
+        "**Yang kami kerjakan:** Setup dan optimasi AI Max Search campaigns, Performance Max, **Google Maps ads** untuk bisnis fisik, dan **pelaporan mingguan**.",
+        "**Tentang budget iklan:** Minimum **Rp 4.500.000/bulan**. Cocok untuk bisnis yang sudah punya **website atau lokasi fisik** yang ingin didatangi pelanggan."
+      ]
     },
     "marketplace": {
       "title": "Marketplace Ads",
-      "description": "Tingkatkan visibilitas toko Anda di Tokopedia dan Shopee. Kami mengoptimasi iklan toko dan iklan produk Anda agar tampil di hasil pencarian untuk keyword yang penting bagi bisnis Anda.",
-      "budget": "Mulai dari Rp 3.000.000/bulan per platform"
+      "description": "**Jutaan orang sudah buka Shopee dan Tokopedia setiap hari dengan niat beli.** Kami pastikan produk Anda yang mereka temukan duluan — bukan kompetitor.",
+      "budget": "Budget iklan minimum: Rp 3.000.000/bulan per platform",
+      "detailHeading": "Dua strategi, satu tujuan: halaman pertama.",
+      "detail": [
+        "Di marketplace, ada dua jenis iklan yang perlu Anda kuasai:",
+        "**1. Search Ads (Iklan Pencarian)** — muncul saat pembeli ketik keyword spesifik. Ini untuk produk yang sudah dicari orang. CPC mulai **Rp 200/klik** di Shopee.",
+        "**2. Discovery Ads (Iklan Produk Serupa)** — muncul di \"Rekomendasi\" dan halaman produk kompetitor. Ini untuk menjangkau pembeli yang **belum tahu produk Anda ada**.",
+        "**Yang sering salah:** Seller baru langsung perang bid di keyword populer seperti \"serum vitamin C\" (**Rp 800-2.000+/klik**) dan kehabisan budget tanpa hasil. Strategi kami: mulai dari **long-tail keyword** yang belum ramai, bangun velocity penjualan dan review, baru naik ke keyword kompetitif dari posisi yang lebih kuat.",
+        "**Timing juga penting:** Traffic Shopee paling tinggi **jam 08.00-10.00 dan 19.00-22.00 WIB**. Kami naikkan bid 15-20% di jam-jam ini dan turunkan di jam sepi — biar budget Anda **tidak habis di jam 3 pagi**.",
+        "**Contoh nyata:** Anda jual kopi arabika di Tokopedia. Daripada langsung bid \"kopi arabika\" (ramai), kami mulai dari **\"kopi arabika gayo 200gr\"** (spesifik, murah). Setelah review dan rating naik, baru kami scale ke keyword utama.",
+        "**Yang kami kerjakan:** Setup dan optimasi Search Ads + Discovery Ads, keyword research & negative keyword management, **bid timing optimization**, ROAS monitoring, dan strategi Shopee Live integration.",
+        "**Tentang budget iklan:** Minimum **Rp 3.000.000/bulan per platform** (Shopee atau Tokopedia). Bisa mulai **satu platform dulu**, lihat hasilnya, baru tambah yang kedua."
+      ]
     }
   },
   "cta": {

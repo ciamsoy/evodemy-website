@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, Fragment } from "react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
 
@@ -55,9 +55,7 @@ const services = [
     accentMid: "rgba(238,77,45,0.25)",
     icon: (
       <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor">
-        {/* Bag handle */}
         <path d="M7.5 7.5V6a4.5 4.5 0 019 0v1.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-        {/* Bag body with S cutout */}
         <path fillRule="evenodd" d="M4.5 7.5h15l-1.2 13.5a1.5 1.5 0 01-1.5 1.35H7.2a1.5 1.5 0 01-1.5-1.35L4.5 7.5zm7.5 3c-1.1 0-2.1.35-2.8.95-.7.6-1.1 1.4-1.1 2.25 0 .7.25 1.3.7 1.8.45.5 1.1.85 1.85 1.1l1.5.45c.55.15.95.35 1.2.6.25.2.35.5.35.8 0 .4-.2.7-.5.95-.35.25-.85.4-1.4.4-.7 0-1.25-.2-1.6-.5-.3-.25-.5-.55-.55-.9h-1.5c.05.7.35 1.35.95 1.85.65.5 1.55.8 2.65.8 1.15 0 2.1-.3 2.8-.9.7-.6 1.05-1.35 1.05-2.2 0-.75-.25-1.35-.75-1.85-.5-.5-1.2-.85-2.05-1.1l-1.4-.4c-.5-.15-.85-.35-1.1-.55-.2-.2-.3-.45-.3-.75 0-.35.15-.65.5-.9.3-.2.75-.35 1.3-.35.55 0 1 .15 1.3.4.3.25.45.55.5.85h1.5c-.1-.7-.4-1.3-1-1.75-.6-.5-1.4-.75-2.35-.75z" />
       </svg>
     ),
@@ -65,7 +63,24 @@ const services = [
   },
 ];
 
-const CYCLE_DURATION = 5000; // 5 seconds per tab
+function BoldText({ text }: { text: string }) {
+  const parts = text.split(/\*\*(.*?)\*\*/g);
+  return (
+    <>
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <strong key={i} className="font-semibold text-dark/90">
+            {part}
+          </strong>
+        ) : (
+          <Fragment key={i}>{part}</Fragment>
+        )
+      )}
+    </>
+  );
+}
+
+const CYCLE_DURATION = 5000;
 
 export default function ServicesSection() {
   const t = useTranslations("services");
@@ -73,11 +88,13 @@ export default function ServicesSection() {
   const [isPaused, setIsPaused] = useState(false);
   const [progress, setProgress] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const [expandedService, setExpandedService] = useState<string | null>(null);
 
   const goToService = useCallback(
     (index: number) => {
       if (index === activeIndex) return;
       setIsTransitioning(true);
+      setExpandedService(null);
       setTimeout(() => {
         setActiveIndex(index);
         setProgress(0);
@@ -87,9 +104,8 @@ export default function ServicesSection() {
     [activeIndex]
   );
 
-  // Auto-cycle
   useEffect(() => {
-    if (isPaused) return;
+    if (isPaused || expandedService) return;
 
     const interval = setInterval(() => {
       setProgress((prev) => {
@@ -103,9 +119,20 @@ export default function ServicesSection() {
     }, 50);
 
     return () => clearInterval(interval);
-  }, [isPaused, activeIndex, goToService]);
+  }, [isPaused, activeIndex, goToService, expandedService]);
 
   const active = services[activeIndex];
+  const isExpanded = expandedService === active.key;
+  const detailParagraphs = t.raw(`${active.key}.detail`) as string[];
+
+  const toggleDetail = () => {
+    if (isExpanded) {
+      setExpandedService(null);
+    } else {
+      setExpandedService(active.key);
+      setIsPaused(true);
+    }
+  };
 
   return (
     <section
@@ -113,16 +140,16 @@ export default function ServicesSection() {
       className="relative py-20 lg:py-28 overflow-hidden transition-colors duration-700"
       style={{ backgroundColor: active.accentLight }}
       onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
+      onMouseLeave={() => {
+        if (!expandedService) setIsPaused(false);
+      }}
     >
-      {/* Accent glow behind phone */}
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full blur-[120px] opacity-30 transition-all duration-700 pointer-events-none"
         style={{ backgroundColor: active.accent }}
       />
 
       <div className="relative z-10 max-w-7xl mx-auto px-6">
-        {/* Section header */}
         <div className="text-center mb-12">
           <p className="text-sm font-semibold uppercase tracking-widest text-dark/50 mb-3">
             {t("subtitle")}
@@ -132,7 +159,6 @@ export default function ServicesSection() {
           </h2>
         </div>
 
-        {/* Tab bar with progress indicators */}
         <div className="flex justify-center gap-2 sm:gap-3 mb-16">
           {services.map((service, i) => (
             <button
@@ -153,7 +179,6 @@ export default function ServicesSection() {
                   : undefined
               }
             >
-              {/* Progress bar fill inside active tab */}
               {i === activeIndex && (
                 <div
                   className="absolute inset-0 bg-white/20 origin-left transition-none"
@@ -166,9 +191,7 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        {/* Content area */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Phone mockup with floating icons */}
           <div className="flex justify-center order-1 lg:order-none">
             <div
               className={`transition-all duration-300 ${
@@ -178,42 +201,34 @@ export default function ServicesSection() {
               }`}
             >
               <div className="relative">
-                {/* Floating icons behind phone */}
                 <div className="absolute inset-0 -inset-x-16 -inset-y-8 pointer-events-none" style={{ color: active.accent }}>
-                  {/* Chart bar */}
                   <svg className="absolute top-4 -left-12 w-10 h-10 opacity-20 animate-[serviceFloat1_3.5s_ease-in-out_infinite]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <rect x="3" y="12" width="4" height="9" rx="1" />
                     <rect x="10" y="6" width="4" height="15" rx="1" />
                     <rect x="17" y="9" width="4" height="12" rx="1" />
                   </svg>
-                  {/* Target */}
                   <svg className="absolute top-16 -right-10 w-9 h-9 opacity-15 animate-[serviceFloat2_4s_ease-in-out_infinite_0.8s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="12" cy="12" r="10" />
                     <circle cx="12" cy="12" r="6" />
                     <circle cx="12" cy="12" r="2" fill="currentColor" />
                   </svg>
-                  {/* Megaphone */}
                   <svg className="absolute bottom-24 -left-14 w-10 h-10 opacity-20 animate-[serviceFloat3_3s_ease-in-out_infinite_0.4s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M18 3v18l-7-4H5a2 2 0 01-2-2V9a2 2 0 012-2h6l7-4z" />
                     <path d="M21 9a3 3 0 010 6" />
                   </svg>
-                  {/* Cursor click */}
                   <svg className="absolute bottom-12 -right-12 w-8 h-8 opacity-15 animate-[serviceFloat4_4.5s_ease-in-out_infinite_1.2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M4 4l7.07 17 2.51-7.39L21 11.07z" />
                     <path d="M13.5 13.5L20 20" />
                   </svg>
-                  {/* Heart / likes */}
                   <svg className="absolute top-1/3 -left-10 w-7 h-7 opacity-15 animate-[serviceFloat2_5s_ease-in-out_infinite_2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
                   </svg>
-                  {/* Dollar / money */}
                   <svg className="absolute top-1/2 -right-8 w-8 h-8 opacity-15 animate-[serviceFloat1_3.8s_ease-in-out_infinite_0.6s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="12" cy="12" r="10" />
                     <path d="M12 6v12m-3-9a3 3 0 003 3 3 3 0 003-3M9 15a3 3 0 003 3 3 3 0 003-3" />
                   </svg>
                 </div>
 
-                {/* Floating platform icon */}
                 <div
                   className="absolute -top-4 -right-4 w-14 h-14 rounded-2xl shadow-xl flex items-center justify-center z-20 transition-colors duration-700"
                   style={{
@@ -224,15 +239,12 @@ export default function ServicesSection() {
                   {active.icon}
                 </div>
 
-                {/* Phone frame */}
                 <div className="relative mx-auto w-[240px] sm:w-[270px]">
                   <div
                     className="relative rounded-[2.5rem] border-[8px] bg-dark/90 shadow-2xl overflow-hidden transition-colors duration-700"
                     style={{ borderColor: active.accent + "40" }}
                   >
-                    {/* Notch */}
                     <div className="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-6 bg-dark/90 rounded-b-2xl z-10" />
-                    {/* Screen */}
                     <div className="relative aspect-[9/19.5] rounded-[2rem] overflow-hidden bg-white">
                       <Image
                         src={active.imageSrc}
@@ -246,7 +258,6 @@ export default function ServicesSection() {
                   </div>
                 </div>
 
-                {/* Decorative ring */}
                 <div
                   className="absolute -bottom-6 -left-6 w-24 h-24 rounded-full border-4 opacity-20 pointer-events-none transition-colors duration-700"
                   style={{ borderColor: active.accent }}
@@ -255,15 +266,14 @@ export default function ServicesSection() {
             </div>
           </div>
 
-          {/* Text content */}
           <div
-            className={`transition-all duration-300 ${
+            className={`transition-all duration-300 text-center lg:text-left ${
               isTransitioning
                 ? "opacity-0 translate-y-[10px]"
                 : "opacity-100 translate-y-0"
             }`}
           >
-            <div className="flex items-center gap-3 mb-4">
+            <div className="flex items-center justify-center lg:justify-start gap-3 mb-4">
               <div
                 className="w-10 h-10 rounded-xl flex items-center justify-center transition-colors duration-700"
                 style={{ backgroundColor: active.accentMid, color: active.accent }}
@@ -276,12 +286,12 @@ export default function ServicesSection() {
             </div>
 
             <div
-              className="w-12 h-1 mb-6 rounded-full transition-colors duration-700"
+              className="w-12 h-1 mb-6 rounded-full mx-auto lg:mx-0 transition-colors duration-700"
               style={{ backgroundColor: active.accent }}
             />
 
-            <p className="text-lg text-dark/70 leading-relaxed mb-6 max-w-lg">
-              {t(`${active.key}.description`)}
+            <p className="text-lg text-dark/70 leading-relaxed mb-6 max-w-lg mx-auto lg:mx-0">
+              <BoldText text={t(`${active.key}.description`)} />
             </p>
 
             <p
@@ -306,10 +316,48 @@ export default function ServicesSection() {
               </svg>
               {t(`${active.key}.budget`)}
             </p>
+
+            {/* Expandable detail toggle */}
+            <div className="mt-6">
+              <button
+                onClick={toggleDetail}
+                className="inline-flex items-center gap-2 text-sm font-semibold transition-colors duration-300 hover:opacity-80"
+                style={{ color: active.accent }}
+              >
+                {isExpanded ? t("showLess") : t("showMore")}
+                <svg
+                  className={`w-4 h-4 transition-transform duration-300 ${isExpanded ? "rotate-180" : ""}`}
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+
+              <div
+                className={`overflow-hidden transition-all duration-500 ease-in-out ${
+                  isExpanded ? "max-h-[2000px] opacity-100 mt-6" : "max-h-0 opacity-0"
+                }`}
+              >
+                <div className="border-l-4 pl-5 space-y-4 max-w-lg mx-auto lg:mx-0 text-left" style={{ borderColor: active.accent + "40" }}>
+                  <h4
+                    className="text-xl font-bold font-[var(--font-nunito)] text-dark"
+                  >
+                    {t(`${active.key}.detailHeading`)}
+                  </h4>
+                  {detailParagraphs.map((paragraph, i) => (
+                    <p key={i} className="text-base text-dark/65 leading-relaxed">
+                      <BoldText text={paragraph} />
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        {/* Dot indicators for mobile */}
         <div className="flex justify-center gap-2 mt-10 lg:hidden">
           {services.map((_, i) => (
             <button
