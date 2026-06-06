@@ -7,7 +7,7 @@ import Image from "next/image";
 const services = [
   {
     key: "meta" as const,
-    imageSrc: "/images/meta-ads.jpg",
+    imageSrc: "/images/service-meta-transparent.png",
     accent: "#1877F2",
     accentLight: "rgba(24,119,242,0.10)",
     accentMid: "rgba(24,119,242,0.25)",
@@ -20,7 +20,7 @@ const services = [
   },
   {
     key: "tiktok" as const,
-    imageSrc: "/images/tiktok-ads.jpg",
+    imageSrc: "/images/service-tiktok-transparent.png",
     accent: "#EE1D52",
     accentLight: "rgba(238,29,82,0.10)",
     accentMid: "rgba(238,29,82,0.25)",
@@ -33,7 +33,7 @@ const services = [
   },
   {
     key: "google" as const,
-    imageSrc: "/images/google-ads.jpg",
+    imageSrc: "/images/service-google-transparent.png",
     accent: "#F4B400",
     accentLight: "rgba(244,180,0,0.10)",
     accentMid: "rgba(244,180,0,0.25)",
@@ -48,15 +48,35 @@ const services = [
     label: "Google",
   },
   {
+    key: "fooddelivery" as const,
+    imageSrc: "/images/service-fooddelivery-transparent.png",
+    accent: "#00B14F",
+    accentLight: "rgba(0,177,79,0.10)",
+    accentMid: "rgba(0,177,79,0.25)",
+    icon: (
+      <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor">
+        {/* Fork — three tines + handle */}
+        <rect x="5.5" y="2" width="1.4" height="5.5" rx="0.7" />
+        <rect x="7.3" y="2" width="1.4" height="5.5" rx="0.7" />
+        <rect x="9.1" y="2" width="1.4" height="5.5" rx="0.7" />
+        <rect x="6.7" y="7" width="2.6" height="13.5" rx="1.3" />
+        {/* Spoon — round bowl + handle */}
+        <ellipse cx="16.2" cy="5.5" rx="2.4" ry="3.3" />
+        <rect x="15.3" y="8.5" width="1.8" height="12" rx="0.9" />
+      </svg>
+    ),
+    label: "Food Delivery",
+  },
+  {
     key: "marketplace" as const,
-    imageSrc: "/images/marketplace-ads.jpg",
+    imageSrc: "/images/service-marketplace-transparent.png",
     accent: "#EE4D2D",
     accentLight: "rgba(238,77,45,0.10)",
     accentMid: "rgba(238,77,45,0.25)",
     icon: (
       <svg viewBox="0 0 24 24" className="w-8 h-8" fill="currentColor">
-        <path d="M7.5 7.5V6a4.5 4.5 0 019 0v1.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-        <path fillRule="evenodd" d="M4.5 7.5h15l-1.2 13.5a1.5 1.5 0 01-1.5 1.35H7.2a1.5 1.5 0 01-1.5-1.35L4.5 7.5zm7.5 3c-1.1 0-2.1.35-2.8.95-.7.6-1.1 1.4-1.1 2.25 0 .7.25 1.3.7 1.8.45.5 1.1.85 1.85 1.1l1.5.45c.55.15.95.35 1.2.6.25.2.35.5.35.8 0 .4-.2.7-.5.95-.35.25-.85.4-1.4.4-.7 0-1.25-.2-1.6-.5-.3-.25-.5-.55-.55-.9h-1.5c.05.7.35 1.35.95 1.85.65.5 1.55.8 2.65.8 1.15 0 2.1-.3 2.8-.9.7-.6 1.05-1.35 1.05-2.2 0-.75-.25-1.35-.75-1.85-.5-.5-1.2-.85-2.05-1.1l-1.4-.4c-.5-.15-.85-.35-1.1-.55-.2-.2-.3-.45-.3-.75 0-.35.15-.65.5-.9.3-.2.75-.35 1.3-.35.55 0 1 .15 1.3.4.3.25.45.55.5.85h1.5c-.1-.7-.4-1.3-1-1.75-.6-.5-1.4-.75-2.35-.75z" />
+        <path d="M8.5 8.5V7a3.5 3.5 0 017 0v1.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        <path fillRule="evenodd" d="M3 8.5h18l-1.4 12a1.5 1.5 0 01-1.5 1.5H5.9A1.5 1.5 0 014.4 20.5L3 8.5z m9 2c-1.1 0-2.1.35-2.8.95-.7.6-1.1 1.4-1.1 2.25 0 .7.25 1.3.7 1.8.45.5 1.1.85 1.85 1.1l1.5.45c.55.15.95.35 1.2.6.25.2.35.5.35.8 0 .4-.2.7-.5.95-.35.25-.85.4-1.4.4-.7 0-1.25-.2-1.6-.5-.3-.25-.5-.55-.55-.9h-1.5c.05.7.35 1.35.95 1.85.65.5 1.55.8 2.65.8 1.15 0 2.1-.3 2.8-.9.7-.6 1.05-1.35 1.05-2.2 0-.75-.25-1.35-.75-1.85-.5-.5-1.2-.85-2.05-1.1l-1.4-.4c-.5-.15-.85-.35-1.1-.55-.2-.2-.3-.45-.3-.75 0-.35.15-.65.5-.9.3-.2.75-.35 1.3-.35.55 0 1 .15 1.3.4.3.25.45.55.5.85h1.5c-.1-.7-.4-1.3-1-1.75-.6-.5-1.4-.75-2.35-.75z" />
       </svg>
     ),
     label: "Shopee",
@@ -137,7 +157,7 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative py-20 lg:py-28 overflow-hidden transition-colors duration-700"
+      className="relative py-20 lg:py-28 overflow-x-clip transition-colors duration-700"
       style={{ backgroundColor: active.accentLight }}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => {
@@ -191,43 +211,44 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          <div className="flex justify-center order-1 lg:order-none">
-            <div
-              className={`transition-all duration-300 ${
-                isTransitioning
-                  ? "opacity-0 translate-x-[-20px]"
-                  : "opacity-100 translate-x-0"
-              }`}
-            >
-              <div className="relative">
-                <div className="absolute inset-0 -inset-x-16 -inset-y-8 pointer-events-none" style={{ color: active.accent }}>
-                  <svg className="absolute top-4 -left-12 w-10 h-10 opacity-20 animate-[serviceFloat1_3.5s_ease-in-out_infinite]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <rect x="3" y="12" width="4" height="9" rx="1" />
-                    <rect x="10" y="6" width="4" height="15" rx="1" />
-                    <rect x="17" y="9" width="4" height="12" rx="1" />
-                  </svg>
-                  <svg className="absolute top-16 -right-10 w-9 h-9 opacity-15 animate-[serviceFloat2_4s_ease-in-out_infinite_0.8s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <circle cx="12" cy="12" r="10" />
-                    <circle cx="12" cy="12" r="6" />
-                    <circle cx="12" cy="12" r="2" fill="currentColor" />
-                  </svg>
-                  <svg className="absolute bottom-24 -left-14 w-10 h-10 opacity-20 animate-[serviceFloat3_3s_ease-in-out_infinite_0.4s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M18 3v18l-7-4H5a2 2 0 01-2-2V9a2 2 0 012-2h6l7-4z" />
-                    <path d="M21 9a3 3 0 010 6" />
-                  </svg>
-                  <svg className="absolute bottom-12 -right-12 w-8 h-8 opacity-15 animate-[serviceFloat4_4.5s_ease-in-out_infinite_1.2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M4 4l7.07 17 2.51-7.39L21 11.07z" />
-                    <path d="M13.5 13.5L20 20" />
-                  </svg>
-                  <svg className="absolute top-1/3 -left-10 w-7 h-7 opacity-15 animate-[serviceFloat2_5s_ease-in-out_infinite_2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
-                  </svg>
-                  <svg className="absolute top-1/2 -right-8 w-8 h-8 opacity-15 animate-[serviceFloat1_3.8s_ease-in-out_infinite_0.6s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="M12 6v12m-3-9a3 3 0 003 3 3 3 0 003-3M9 15a3 3 0 003 3 3 3 0 003-3" />
-                  </svg>
-                </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start lg:items-stretch">
+          <div className="flex justify-center order-1 lg:order-none lg:self-stretch lg:items-start">
+            <div className={`lg:sticky transition-all duration-500 ${isExpanded ? "lg:top-48" : "lg:top-28"}`}>
+              <div
+                className={`transition-all duration-300 ${
+                  isTransitioning
+                    ? "opacity-0 translate-x-[-20px]"
+                    : "opacity-100 translate-x-0"
+                }`}
+              >
+                <div className="relative">
+                  <div className="absolute inset-0 -inset-x-16 -inset-y-8 pointer-events-none" style={{ color: active.accent }}>
+                    <svg className="absolute top-4 -left-12 w-10 h-10 opacity-20 animate-[serviceFloat1_3.5s_ease-in-out_infinite]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="3" y="12" width="4" height="9" rx="1" />
+                      <rect x="10" y="6" width="4" height="15" rx="1" />
+                      <rect x="17" y="9" width="4" height="12" rx="1" />
+                    </svg>
+                    <svg className="absolute top-16 -right-10 w-9 h-9 opacity-15 animate-[serviceFloat2_4s_ease-in-out_infinite_0.8s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="6" />
+                      <circle cx="12" cy="12" r="2" fill="currentColor" />
+                    </svg>
+                    <svg className="absolute bottom-24 -left-14 w-10 h-10 opacity-20 animate-[serviceFloat3_3s_ease-in-out_infinite_0.4s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M18 3v18l-7-4H5a2 2 0 01-2-2V9a2 2 0 012-2h6l7-4z" />
+                      <path d="M21 9a3 3 0 010 6" />
+                    </svg>
+                    <svg className="absolute bottom-12 -right-12 w-8 h-8 opacity-15 animate-[serviceFloat4_4.5s_ease-in-out_infinite_1.2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M4 4l7.07 17 2.51-7.39L21 11.07z" />
+                      <path d="M13.5 13.5L20 20" />
+                    </svg>
+                    <svg className="absolute top-1/3 -left-10 w-7 h-7 opacity-15 animate-[serviceFloat2_5s_ease-in-out_infinite_2s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                    </svg>
+                    <svg className="absolute top-1/2 -right-8 w-8 h-8 opacity-15 animate-[serviceFloat1_3.8s_ease-in-out_infinite_0.6s]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M12 6v12m-3-9a3 3 0 003 3 3 3 0 003-3M9 15a3 3 0 003 3 3 3 0 003-3" />
+                    </svg>
+                  </div>
 
                 <div
                   className="absolute -top-4 -right-4 w-14 h-14 rounded-2xl shadow-xl flex items-center justify-center z-20 transition-colors duration-700"
@@ -239,22 +260,16 @@ export default function ServicesSection() {
                   {active.icon}
                 </div>
 
-                <div className="relative mx-auto w-[240px] sm:w-[270px]">
-                  <div
-                    className="relative rounded-[2.5rem] border-[8px] bg-dark/90 shadow-2xl overflow-hidden transition-colors duration-700"
-                    style={{ borderColor: active.accent + "40" }}
-                  >
-                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-6 bg-dark/90 rounded-b-2xl z-10" />
-                    <div className="relative aspect-[9/19.5] rounded-[2rem] overflow-hidden bg-white">
-                      <Image
-                        src={active.imageSrc}
-                        alt={t(`${active.key}.title`)}
-                        fill
-                        className="object-cover"
-                        sizes="270px"
-                        priority={activeIndex === 0}
-                      />
-                    </div>
+                <div className="relative mx-auto w-[320px] max-w-full sm:w-[380px] lg:w-[430px]">
+                  <div className="relative aspect-square">
+                    <Image
+                      src={active.imageSrc}
+                      alt={t(`${active.key}.title`)}
+                      fill
+                      className="object-contain drop-shadow-2xl"
+                      sizes="(min-width: 1024px) 430px, min(100vw - 48px, 430px)"
+                      priority={activeIndex === 0}
+                    />
                   </div>
                 </div>
 
@@ -262,6 +277,7 @@ export default function ServicesSection() {
                   className="absolute -bottom-6 -left-6 w-24 h-24 rounded-full border-4 opacity-20 pointer-events-none transition-colors duration-700"
                   style={{ borderColor: active.accent }}
                 />
+                </div>
               </div>
             </div>
           </div>
@@ -315,6 +331,14 @@ export default function ServicesSection() {
                 />
               </svg>
               {t(`${active.key}.budget`)}
+            </p>
+
+            <p className="flex items-center gap-1.5 text-xs text-dark/40 mt-2 max-w-lg mx-auto lg:mx-0">
+              <svg className="w-3 h-3 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <circle cx="12" cy="12" r="10" />
+                <path strokeLinecap="round" d="M12 8h.01M12 11v5" />
+              </svg>
+              {t("budgetDisclaimer")}
             </p>
 
             {/* Expandable detail toggle */}

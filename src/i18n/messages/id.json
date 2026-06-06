@@ -14,31 +14,33 @@
   },
   "about": {
     "title": "Tentang Evodemy",
-    "description1": "Evodemy adalah agensi digital advertising yang berdomisili di Surabaya. Kami membantu para entrepreneurs mengembangkan bisnis mereka melalui penempatan iklan strategis di Meta, TikTok, Google, dan marketplace terkemuka seperti Tokopedia dan Shopee.",
+    "description1": "Evodemy adalah Digital Advertising Agency yang berdomisili di Surabaya. Kami membantu para entrepreneurs mengembangkan bisnis mereka melalui penempatan iklan strategis di Meta, TikTok, Google, dan marketplace terkemuka seperti Tokopedia dan Shopee.",
     "description2": "Dengan keahlian yang dibangun sejak 2014, kami fokus pada hal yang penting: membawa brand Anda ke hadapan audience yang tepat, mendorong penjualan nyata, dan memastikan setiap rupiah iklan Anda bekerja maksimal."
   },
   "services": {
     "subtitle": "Layanan Kami",
+    "budgetDisclaimer": "Ini adalah budget iklan ke platform, bukan biaya layanan kami.",
     "title": "Iklan yang Efektif",
     "showMore": "Selengkapnya",
     "showLess": "Sembunyikan",
     "meta": {
       "title": "Meta Ads",
-      "description": "Di Indonesia, **112 juta orang buka WhatsApp setiap hari**. Kami pastikan iklan Anda tidak sekadar dilihat — tapi langsung menghasilkan **percakapan dan penjualan lewat WhatsApp**.",
+      "description": "**56% performa iklan Meta ditentukan oleh creative** — bukan targeting. Kami build iklan yang dikenali algoritma Andromeda, lalu dikonversi lewat **ekosistem WhatsApp**.",
       "budget": "Budget iklan minimum: Rp 20.000/hari — tergantung jumlah kota yang ditarget",
-      "detailHeading": "Kenapa WhatsApp, bukan sekadar likes?",
+      "detailHeading": "Creative adalah targeting baru.",
       "detail": [
-        "Di 2026, **creative menentukan 56% performa iklan Meta** — bukan targeting. Algoritma Andromeda sudah cukup pintar menemukan audience Anda, selama materi iklan Anda kuat.",
-        "Yang membuat Meta powerful di Indonesia: **Click-to-WhatsApp Ads (CTWA)**. Data menunjukkan CTWA menghasilkan **konversi 94% lebih tinggi** dan **biaya per lead 92% lebih rendah** dibanding landing page tradisional. Pelanggan Anda lebih nyaman chat dulu sebelum beli — kami manfaatkan kebiasaan itu.",
-        "**Contoh nyata:** Anda punya bisnis oleh-oleh di Surabaya. Kami jalankan carousel di Instagram yang langsung terhubung ke WhatsApp bisnis Anda. Pelanggan klik, chat, pesan — **dalam hitungan menit**. Ditambah retargeting ke orang yang sudah pernah kunjungi profil Anda tapi belum beli.",
-        "**Yang kami kerjakan:** Setup dan optimasi Advantage+ Sales Campaigns, CTWA, WhatsApp Flows, retargeting, dan **pelaporan mingguan** agar Anda selalu tahu performa iklan Anda.",
-        "**Tentang budget iklan:** Minimum budget platform Meta saat ini adalah **Rp 20.000/hari**. Total budget tergantung **jumlah kota yang Anda target** — semakin banyak kota, semakin besar budget yang dibutuhkan. Rekomendasi kami: mulai satu kota dulu, buktikan hasilnya, baru scale ke kota lain."
+        "Meta merombak cara kerjanya. Sistem AI mereka, Andromeda, sekarang menemukan audience Anda **berdasarkan materi iklan yang Anda buat** — bukan interest atau demografi yang Anda pilih. Dan GEM, lapisan ranking di atasnya, belajar dari pola engagement untuk menentukan iklan mana yang ditampilkan berikutnya. Hasilnya: Anda tidak bisa out-target sistem ini. Yang bisa Anda lakukan adalah **membuat creative yang lebih baik dari kompetitor**.",
+        "**Data resmi dari tim data science Meta: 56% performa kampanye ditentukan oleh kualitas creative** — lebih dari targeting, budget, placement, dan timing digabung. Ini mengubah cara kami bekerja. Kami tidak menghabiskan waktu mengutak-atik audience atau struktur kampanye. Kami fokus di mana hasilnya nyata: **creative yang membuat orang berhenti scroll**.",
+        "Di Indonesia, **WhatsApp adalah medium kepercayaan utama**. **Click-to-WhatsApp Ads (CTWA)** mengubah klik iklan menjadi percakapan langsung di WhatsApp bisnis Anda — dengan **72-hour free conversation window**, setiap chat yang masuk dari iklan tidak menambah biaya messaging. Pembeli Indonesia memang lebih nyaman chat sebelum beli, dan CTWA yang dikelola dengan benar memanfaatkan kebiasaan itu.",
+        "**Contoh nyata:** Anda punya klinik kecantikan di Surabaya. Kami jalankan iklan Instagram dengan visual yang kuat, terhubung langsung ke WhatsApp Anda. Calon pelanggan klik, tanya-tanya, booking — **semua dalam satu percakapan**. Meta Advantage+ otomatis cari orang yang paling mungkin melakukan itu, di seluruh kota yang Anda target.",
+        "**Yang kami kerjakan:** Setup dan optimasi **Advantage+ Sales Campaigns** (17% lower CPA vs kampanye manual), Click-to-WhatsApp Ads dengan attribution yang benar, **WhatsApp Status Ads** (placement baru 2026 langsung di Status WA), WhatsApp Flows untuk qualify otomatis, dan **laporan mingguan**.",
+        "**Tentang budget:** Minimum platform Meta **Rp 20.000/hari**. Total budget tergantung jumlah kota yang ditarget. Rekomendasi kami: mulai satu kota, validasi hasilnya, baru scale."
       ]
     },
     "tiktok": {
       "title": "TikTok Ads",
       "description": "TikTok bukan cuma hiburan — ini **mesin pencari dan marketplace sekaligus**. Kami bantu iklan Anda tampil di semuanya: dari feed, search, sampai TikTok Shop.",
-      "budget": "Budget iklan minimum: Rp 6.000.000/bulan",
+      "budget": "Budget iklan minimum: Rp 200.000/hari",
       "detailHeading": "Hiburan dulu, jualan kemudian.",
       "detail": [
         "Di TikTok, iklan yang terasa seperti konten biasa justru **paling efektif**. Algoritma **Smart+** otomatis menemukan audience terbaik — yang penting materi iklan Anda **tidak di-skip**.",
@@ -48,13 +50,13 @@
         "**3. TikTok Shop + GMV Max** — wajib untuk seller TikTok Shop. GMV Max otomatis alokasikan budget ke kombinasi iklan, organic, dan affiliate yang **paling menghasilkan GMV**.",
         "**Contoh nyata:** Anda jual skincare lokal. Kami pastikan iklan Anda muncul di feed yang tepat lewat Smart+, sekaligus tampil di hasil pencarian \"serum vitamin C murah\". Kalau Anda punya TikTok Shop, **GMV Max handle sisanya**.",
         "**Yang kami kerjakan:** Setup dan optimasi Smart+ campaigns, TikTok Search Ads, GMV Max untuk TikTok Shop, dan **pelaporan mingguan**.",
-        "**Tentang budget iklan:** Minimum **Rp 6.000.000/bulan** karena TikTok memiliki minimum spend platform yang lebih besar dari Meta."
+        "**Tentang budget iklan:** Minimum **Rp 200.000/hari** per campaign — lebih besar dari Meta karena TikTok memiliki minimum spend platform yang lebih tinggi."
       ]
     },
     "google": {
       "title": "Google Ads",
       "description": "Meta dan TikTok menciptakan keinginan. **Google menangkap niat.** Saat orang sudah tahu apa yang mereka cari, pastikan bisnis Anda yang muncul pertama.",
-      "budget": "Budget iklan minimum: Rp 4.500.000/bulan",
+      "budget": "Budget iklan minimum: Rp 50.000/hari per campaign",
       "detailHeading": "Tangkap orang yang sudah siap beli.",
       "detail": [
         "Google berbeda dari platform sosial: di sini, pelanggan datang **dengan niat**. Mereka ketik \"jasa catering Surabaya\" atau \"toko bunga terdekat\" — dan iklan Anda harus ada di situ.",
@@ -63,13 +65,28 @@
         "**2. Performance Max** — satu campaign yang tampil di **Search, Maps, YouTube, Display, dan Gmail sekaligus**. 62% klik Google Ads sekarang datang dari PMax.",
         "**Contoh nyata:** Anda punya klinik gigi di Surabaya. Seseorang Google \"veneer gigi Surabaya harga\" — **iklan Anda muncul di posisi teratas**. Mereka klik, lihat Maps dengan rating 4.9 bintang Anda, dan langsung telepon. Itu Google Ads bekerja.",
         "**Yang kami kerjakan:** Setup dan optimasi AI Max Search campaigns, Performance Max, **Google Maps ads** untuk bisnis fisik, dan **pelaporan mingguan**.",
-        "**Tentang budget iklan:** Minimum **Rp 4.500.000/bulan**. Cocok untuk bisnis yang sudah punya **website atau lokasi fisik** yang ingin didatangi pelanggan."
+        "**Tentang budget iklan:** Minimum **Rp 50.000/hari** per campaign. Cocok untuk bisnis yang sudah punya **website atau lokasi fisik** yang ingin didatangi pelanggan."
+      ]
+    },
+    "fooddelivery": {
+      "title": "Food Delivery Ads",
+      "description": "GrabFood dan GoFood bukan cuma tempat pesan makan — ini **mesin niat beli yang paling spesifik** di F&B. Pelanggan sudah buka appnya, sudah lapar, **tinggal memilih siapa yang mereka pesan**.",
+      "budget": "Budget mulai Rp 1.500.000/bulan per platform",
+      "detailHeading": "Menang di momen ketika orang lapar.",
+      "detail": [
+        "Berbeda dari Meta atau TikTok yang menciptakan keinginan, GrabFood dan GoFood digunakan oleh orang yang **sudah memutuskan mereka mau order sekarang**. Ini bukan traffic dingin — ini purchase intent tertinggi yang bisa Anda dapatkan di industri F&B. Dengan ratusan merchant di setiap kota, satu-satunya pertanyaannya: **apakah mereka menemukan Anda sebelum menemukan kompetitor?**",
+        "**Dua jenis iklan utama:**",
+        "**1. Sponsored Listings** — restoran atau merchant Anda muncul di posisi teratas hasil pencarian dan category browse. Pembeli yang cari 'ayam geprek' atau 'kopi susu' di area Anda langsung melihat Anda duluan. Format ini bekerja untuk produk yang sudah ada demand-nya.",
+        "**2. Discovery Ads** — muncul di bagian rekomendasi dan feed eksplorasi untuk menjangkau pengguna yang belum tahu bisnis Anda ada. Efektif untuk brand baru atau menu baru yang ingin trial.",
+        "**Yang sering diabaikan:** Di platform food delivery, iklan tidak berdiri sendiri. Rating, kualitas menu, foto, promo, jarak, dan konsistensi operasional ikut mempengaruhi seberapa kuat iklan Anda mengubah impresi menjadi pesanan. Artinya **iklan yang didukung merchant profile bagus menghasilkan lebih banyak pesanan dengan biaya lebih rendah**. Kami bantu Anda optimasi keduanya.",
+        "**Yang kami kerjakan:** Setup dan optimasi Sponsored Listings + Discovery Ads di GrabFood dan GoFood, strategi bid di jam-jam peak order, monitoring CPO (cost per order), dan **laporan mingguan** performa pesanan dari iklan.",
+        "**Tentang budget:** Model iklan berbasis cost-per-order — Anda bayar per pesanan yang dihasilkan iklan. Budget mulai **Rp 1.500.000/bulan per platform**. Bisa mulai satu platform dulu, lihat hasilnya, baru tambah yang kedua."
       ]
     },
     "marketplace": {
       "title": "Marketplace Ads",
       "description": "**Jutaan orang sudah buka Shopee dan Tokopedia setiap hari dengan niat beli.** Kami pastikan produk Anda yang mereka temukan duluan — bukan kompetitor.",
-      "budget": "Budget iklan minimum: Rp 3.000.000/bulan per platform",
+      "budget": "Budget iklan minimum: Rp 20.000/hari per platform",
       "detailHeading": "Dua strategi, satu tujuan: halaman pertama.",
       "detail": [
         "Di marketplace, ada dua jenis iklan yang perlu Anda kuasai:",
@@ -79,7 +96,7 @@
         "**Timing juga penting:** Traffic Shopee paling tinggi **jam 08.00-10.00 dan 19.00-22.00 WIB**. Kami naikkan bid 15-20% di jam-jam ini dan turunkan di jam sepi — biar budget Anda **tidak habis di jam 3 pagi**.",
         "**Contoh nyata:** Anda jual kopi arabika di Tokopedia. Daripada langsung bid \"kopi arabika\" (ramai), kami mulai dari **\"kopi arabika gayo 200gr\"** (spesifik, murah). Setelah review dan rating naik, baru kami scale ke keyword utama.",
         "**Yang kami kerjakan:** Setup dan optimasi Search Ads + Discovery Ads, keyword research & negative keyword management, **bid timing optimization**, ROAS monitoring, dan strategi Shopee Live integration.",
-        "**Tentang budget iklan:** Minimum **Rp 3.000.000/bulan per platform** (Shopee atau Tokopedia). Bisa mulai **satu platform dulu**, lihat hasilnya, baru tambah yang kedua."
+        "**Tentang budget iklan:** Minimum **Rp 20.000/hari per platform** (Shopee atau Tokopedia). Bisa mulai **satu platform dulu**, lihat hasilnya, baru tambah yang kedua."
       ]
     }
   },

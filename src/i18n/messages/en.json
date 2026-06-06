@@ -19,26 +19,28 @@
   },
   "services": {
     "subtitle": "Our Services",
+    "budgetDisclaimer": "This is your ad spend to the platform — not our service fee.",
     "title": "Advertising That Works",
     "showMore": "Learn more",
     "showLess": "Show less",
     "meta": {
       "title": "Meta Ads",
-      "description": "In Indonesia, **112 million people open WhatsApp every day**. We make sure your ads don't just get seen — they drive **real conversations and sales through WhatsApp**.",
+      "description": "**56% of Meta ad performance is determined by creative** — not targeting. We build ads the Andromeda algorithm finds, then converts through **WhatsApp**.",
       "budget": "Minimum ad budget: Rp 20,000/day — depends on number of cities targeted",
-      "detailHeading": "Why WhatsApp, not just likes?",
+      "detailHeading": "Creative is the new targeting.",
       "detail": [
-        "In 2026, **creative determines 56% of Meta ad performance** — not targeting. The Andromeda algorithm is smart enough to find your audience, as long as your ad material is strong.",
-        "What makes Meta powerful in Indonesia: **Click-to-WhatsApp Ads (CTWA)**. Data shows CTWA delivers **94% higher conversion rates** and **92% lower cost per lead** compared to traditional landing pages. Your customers are more comfortable chatting before buying — we leverage that behavior.",
-        "**Real example:** You run a souvenir business in Surabaya. We run Instagram carousel ads connected directly to your business WhatsApp. Customer clicks, chats, orders — **in minutes**. Plus retargeting for people who visited your profile but haven't bought yet.",
-        "**What we do:** Setup and optimization of Advantage+ Sales Campaigns, CTWA, WhatsApp Flows, retargeting, and **weekly reporting** so you always know how your ads are performing.",
-        "**About ad budget:** Meta's current minimum platform budget is **Rp 20,000/day**. Total budget depends on **how many cities you target** — more cities means a larger budget. Our recommendation: start with one city, prove the results, then scale to others."
+        "Meta rebuilt how their system works. Their AI — Andromeda — now finds your audience **based on what your ad says**, not the interests or demographics you select. And GEM, the ranking layer on top, learns from engagement patterns to determine what gets shown next. The result: you can't out-target this system. You can only **out-create your competitors**.",
+        "**Meta's own data science team: 56% of campaign performance is determined by creative quality** — more than targeting, budget, placement, and timing combined. This changes how we work. We don't obsess over audience tweaks or campaign architecture. We focus where results actually happen: **creative that stops the scroll**.",
+        "In Indonesia, **WhatsApp is the primary trust medium**. **Click-to-WhatsApp Ads (CTWA)** turns every ad click into a direct conversation in your WhatsApp Business inbox — with the **72-hour free conversation window**, every chat initiated from an ad costs nothing in messaging fees. Indonesian buyers prefer to chat before buying, and correctly set up CTWA leverages exactly that.",
+        "**Real example:** You run a beauty clinic in Surabaya. We run Instagram ads with strong visuals connected directly to your WhatsApp. A potential customer clicks, asks questions, books — **all in one conversation**. Meta Advantage+ automatically finds the people most likely to do exactly that, across every city you target.",
+        "**What we do:** Setup and optimization of **Advantage+ Sales Campaigns** (17% lower CPA vs manual campaigns), Click-to-WhatsApp Ads with proper attribution, **WhatsApp Status Ads** (the new 2026 placement inside WhatsApp Status), WhatsApp Flows for automated qualification, and **weekly reporting**.",
+        "**About budget:** Meta's minimum platform budget is **Rp 20,000/day**. Total depends on how many cities you target. Our recommendation: start with one city, validate results, then scale."
       ]
     },
     "tiktok": {
       "title": "TikTok Ads",
       "description": "TikTok isn't just entertainment — it's a **search engine and marketplace rolled into one**. We help your ads appear everywhere: from feed, to search, to TikTok Shop.",
-      "budget": "Minimum ad budget: Rp 6,000,000/month",
+      "budget": "Minimum ad budget: Rp 200,000/day",
       "detailHeading": "Entertainment first, sales follow.",
       "detail": [
         "On TikTok, ads that feel like regular content are **the most effective**. The **Smart+** algorithm automatically finds the best audience — what matters is that your ad material **doesn't get skipped**.",
@@ -48,13 +50,13 @@
         "**3. TikTok Shop + GMV Max** — mandatory for TikTok Shop sellers. GMV Max automatically allocates budget across ads, organic, and affiliate combinations that **generate the most GMV**.",
         "**Real example:** You sell local skincare. We make sure your ads appear in the right feeds via Smart+, while also showing up in search results for \"affordable vitamin C serum\". If you have a TikTok Shop, **GMV Max handles the rest**.",
         "**What we do:** Setup and optimization of Smart+ campaigns, TikTok Search Ads, GMV Max for TikTok Shop, and **weekly reporting**.",
-        "**About ad budget:** Minimum **Rp 6,000,000/month** because TikTok has a higher minimum platform spend than Meta."
+        "**About ad budget:** Minimum **Rp 200,000/day** per campaign — higher than Meta because TikTok has a larger minimum platform spend."
       ]
     },
     "google": {
       "title": "Google Ads",
       "description": "Meta and TikTok create desire. **Google captures intent.** When people already know what they're looking for, make sure your business shows up first.",
-      "budget": "Minimum ad budget: Rp 4,500,000/month",
+      "budget": "Minimum ad budget: Rp 50,000/day per campaign",
       "detailHeading": "Capture people who are ready to buy.",
       "detail": [
         "Google is different from social platforms: here, customers come **with intent**. They type \"catering service Surabaya\" or \"nearest flower shop\" — and your ad needs to be there.",
@@ -63,13 +65,28 @@
         "**2. Performance Max** — one campaign that appears across **Search, Maps, YouTube, Display, and Gmail simultaneously**. 62% of Google Ads clicks now come from PMax.",
         "**Real example:** You own a dental clinic in Surabaya. Someone Googles \"dental veneer Surabaya price\" — **your ad appears at the top**. They click, see your Maps listing with a 4.9-star rating, and call immediately. That's Google Ads working.",
         "**What we do:** Setup and optimization of AI Max Search campaigns, Performance Max, **Google Maps ads** for physical businesses, and **weekly reporting**.",
-        "**About ad budget:** Minimum **Rp 4,500,000/month**. Ideal for businesses that already have a **website or physical location** they want customers to visit."
+        "**About ad budget:** Minimum **Rp 50,000/day** per campaign. Ideal for businesses that already have a **website or physical location** they want customers to visit."
+      ]
+    },
+    "fooddelivery": {
+      "title": "Food Delivery Ads",
+      "description": "GrabFood and GoFood aren't just ordering apps — they're the **highest-intent buying engine** in F&B. Your customers are already in the app, already hungry, **just deciding who to order from**.",
+      "budget": "Budget from Rp 1,500,000/month per platform",
+      "detailHeading": "Win the moment when people are hungry.",
+      "detail": [
+        "Unlike Meta or TikTok which create desire, GrabFood and GoFood are used by people who have **already decided they're ordering right now**. This isn't cold traffic — it's the highest purchase intent available in F&B. With hundreds of merchants in every city, the only question is: **do they find you before they find your competitors?**",
+        "**Two main ad types:**",
+        "**1. Sponsored Listings** — your restaurant or merchant appears at the top of search results and category browsing. Buyers looking for 'fried chicken' or 'milk coffee' in your area see you first. This format works for products with existing demand.",
+        "**2. Discovery Ads** — appear in recommendation sections and explore feeds to reach users who don't know your business exists yet. Effective for new brands or new menu items looking for trial orders.",
+        "**What's often overlooked:** On food delivery platforms, ads do not work in isolation. Ratings, menu quality, photos, promos, distance, and operational consistency all affect how well impressions turn into orders. This means **ads backed by a strong merchant profile generate more orders at lower cost**. We help you optimize both.",
+        "**What we do:** Setup and optimization of Sponsored Listings + Discovery Ads on GrabFood and GoFood, bid strategy during peak order hours, CPO (cost per order) monitoring, and **weekly reporting** on orders generated from ads.",
+        "**About budget:** Ads run on a cost-per-order model — you pay per order generated. Budget starts from **Rp 1,500,000/month per platform**. Start with one platform, see results, then add the second."
       ]
     },
     "marketplace": {
       "title": "Marketplace Ads",
       "description": "**Millions of people open Shopee and Tokopedia every day ready to buy.** We make sure they find your products first — not your competitors'.",
-      "budget": "Minimum ad budget: Rp 3,000,000/month per platform",
+      "budget": "Minimum ad budget: Rp 20,000/day per platform",
       "detailHeading": "Two strategies, one goal: page one.",
       "detail": [
         "On marketplaces, there are two types of ads you need to master:",
@@ -79,7 +96,7 @@
         "**Timing matters too:** Shopee traffic peaks at **8-10 AM and 7-10 PM WIB**. We raise bids 15-20% during peak hours and lower them during quiet hours — so your budget **doesn't run out at 3 AM**.",
         "**Real example:** You sell arabica coffee on Tokopedia. Instead of bidding on \"arabica coffee\" (crowded), we start with **\"gayo arabica coffee 200g\"** (specific, affordable). After reviews and ratings climb, we scale to the main keywords.",
         "**What we do:** Setup and optimization of Search Ads + Discovery Ads, keyword research & negative keyword management, **bid timing optimization**, ROAS monitoring, and Shopee Live integration strategy.",
-        "**About ad budget:** Minimum **Rp 3,000,000/month per platform** (Shopee or Tokopedia). You can start with **one platform first**, see results, then add the second."
+        "**About ad budget:** Minimum **Rp 20,000/day per platform** (Shopee or Tokopedia). You can start with **one platform first**, see results, then add the second."
       ]
     }
   },
