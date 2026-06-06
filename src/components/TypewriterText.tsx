@@ -16,7 +16,7 @@ export default function TypewriterText({
   pauseDuration = 2000,
 }: TypewriterTextProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [displayText, setDisplayText] = useState("");
+  const [displayText, setDisplayText] = useState(sentences[0] ?? "");
   const [isDeleting, setIsDeleting] = useState(false);
 
   const tick = useCallback(() => {

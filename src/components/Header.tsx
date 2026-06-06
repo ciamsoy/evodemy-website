@@ -19,6 +19,7 @@ export default function Header() {
     function checkHeroTheme() {
       setLightHero(document.body.dataset.heroTheme === "light");
     }
+    handleScroll();
     checkHeroTheme();
     const raf = requestAnimationFrame(checkHeroTheme);
     const observer = new MutationObserver(checkHeroTheme);

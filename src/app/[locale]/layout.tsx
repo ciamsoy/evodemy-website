@@ -62,7 +62,7 @@ export default async function LocaleLayout({
   const messages = (await import(`@/i18n/messages/${locale}.json`)).default;
 
   return (
-    <html lang={locale} className={`${inter.variable} ${nunito.variable}`}>
+    <html lang={locale} className={`${inter.variable} ${nunito.variable}`} data-scroll-behavior="smooth">
       <head>
         <JsonLd />
       </head>

@@ -17,6 +17,8 @@ import { useEffect } from "react";
  */
 export default function ScrollReveal() {
   useEffect(() => {
+    const observed = new WeakSet<Element>();
+
     const activate = (el: Element) => {
       el.classList.add("visible");
       observer.unobserve(el);
@@ -31,13 +33,6 @@ export default function ScrollReveal() {
       { threshold: 0.05, rootMargin: "0px 0px -20px 0px" }
     );
 
-    // Observe all elements — IntersectionObserver handles scroll-triggered reveals.
-    document.querySelectorAll(".reveal, .reveal-stagger").forEach((el) => {
-      observer.observe(el);
-    });
-
-    // Also do a direct viewport check for elements already on screen.
-    // Falls back to resize event for environments where innerHeight starts at 0.
     const checkInViewport = () => {
       const vh = window.innerHeight || document.documentElement.clientHeight;
       if (!vh) return;
@@ -46,11 +41,27 @@ export default function ScrollReveal() {
       });
     };
 
+    const observeRevealElements = () => {
+      document.querySelectorAll(".reveal:not(.visible), .reveal-stagger:not(.visible)").forEach((el) => {
+        if (!observed.has(el)) {
+          observed.add(el);
+          observer.observe(el);
+        }
+      });
+      checkInViewport();
+    };
+
+    // Initial page plus newly mounted route content after client-side navigation.
+    observeRevealElements();
+    const mutationObserver = new MutationObserver(observeRevealElements);
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
     checkInViewport();
     window.addEventListener("resize", checkInViewport, { once: true });
 
     return () => {
       observer.disconnect();
+      mutationObserver.disconnect();
       window.removeEventListener("resize", checkInViewport);
     };
   }, []);

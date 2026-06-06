@@ -2,13 +2,13 @@
 
 /**
  * Animated floating background icons for the Evodemy character.
- * Arranged in a loose orbital arc around the character position.
+ * Arranged in a loose orbit around the character position.
  * Uses pure CSS animations — no JS libraries.
  */
 export default function FloatingIcons({ className = "" }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 400 500"
+      viewBox="0 0 420 520"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={`absolute right-0 top-0 w-1/2 h-full ${className}`}
@@ -29,54 +29,57 @@ export default function FloatingIcons({ className = "" }: { className?: string }
         .fi-6 { animation: iconFloat2 3.8s ease-in-out infinite 0.6s; }
       `}</style>
 
-      {/* Bar chart — upper left near shoulder */}
+      <ellipse cx="300" cy="260" rx="118" ry="200" stroke="currentColor" strokeWidth="2" opacity="0.12" />
+      <ellipse cx="300" cy="260" rx="78" ry="145" stroke="currentColor" strokeWidth="2" opacity="0.08" />
+
+      {/* Bar chart — upper left of orbit */}
       <g className="fi-3" opacity="0.30">
-        <rect x="158" y="45" width="12" height="36" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
-        <rect x="176" y="30" width="12" height="51" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
-        <rect x="194" y="52" width="12" height="29" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
+        <rect x="226" y="62" width="12" height="36" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
+        <rect x="244" y="47" width="12" height="51" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
+        <rect x="262" y="69" width="12" height="29" rx="3" stroke="currentColor" strokeWidth="2.5" fill="none" />
       </g>
 
-      {/* Envelope — upper right */}
+      {/* Envelope — upper right of orbit */}
       <g className="fi-2" opacity="0.30">
-        <rect x="285" y="92" width="60" height="42" rx="4" stroke="currentColor" strokeWidth="3" fill="none" />
-        <path d="M285 96l30 20 30-20" stroke="currentColor" strokeWidth="3" fill="none" />
+        <rect x="334" y="128" width="60" height="42" rx="4" stroke="currentColor" strokeWidth="3" fill="none" />
+        <path d="M334 132l30 20 30-20" stroke="currentColor" strokeWidth="3" fill="none" />
       </g>
 
-      {/* Puzzle piece — left mid-upper */}
+      {/* Puzzle piece — left side of orbit */}
       <g className="fi-1" opacity="0.30">
-        <rect x="148" y="168" width="34" height="34" rx="4" stroke="currentColor" strokeWidth="3" fill="none" />
-        <path d="M165 168 q0-8 8-8 q8 0 8 8" stroke="currentColor" strokeWidth="3" fill="none" />
-        <path d="M182 185 q8 0 8 8 q0 8-8 8" stroke="currentColor" strokeWidth="3" fill="none" />
+        <rect x="182" y="218" width="34" height="34" rx="4" stroke="currentColor" strokeWidth="3" fill="none" />
+        <path d="M199 218 q0-8 8-8 q8 0 8 8" stroke="currentColor" strokeWidth="3" fill="none" />
+        <path d="M216 235 q8 0 8 8 q0 8-8 8" stroke="currentColor" strokeWidth="3" fill="none" />
       </g>
 
       {/* Globe — right middle */}
       <g className="fi-4" opacity="0.30">
-        <circle cx="345" cy="245" r="26" stroke="currentColor" strokeWidth="3" fill="none" />
-        <ellipse cx="345" cy="245" rx="11" ry="26" stroke="currentColor" strokeWidth="2" fill="none" />
-        <line x1="319" y1="245" x2="371" y2="245" stroke="currentColor" strokeWidth="2" />
-        <line x1="345" y1="219" x2="345" y2="271" stroke="currentColor" strokeWidth="2" />
+        <circle cx="384" cy="276" r="24" stroke="currentColor" strokeWidth="3" fill="none" />
+        <ellipse cx="384" cy="276" rx="10" ry="24" stroke="currentColor" strokeWidth="2" fill="none" />
+        <line x1="360" y1="276" x2="408" y2="276" stroke="currentColor" strokeWidth="2" />
+        <line x1="384" y1="252" x2="384" y2="300" stroke="currentColor" strokeWidth="2" />
       </g>
 
-      {/* Camera — left lower */}
+      {/* Camera — lower left of orbit */}
       <g className="fi-3" opacity="0.30">
-        <rect x="148" y="308" width="55" height="38" rx="5" stroke="currentColor" strokeWidth="3" fill="none" />
-        <circle cx="175" cy="327" r="12" stroke="currentColor" strokeWidth="3" fill="none" />
-        <rect x="163" y="301" width="22" height="8" rx="3" stroke="currentColor" strokeWidth="3" fill="none" />
+        <rect x="213" y="356" width="55" height="38" rx="5" stroke="currentColor" strokeWidth="3" fill="none" />
+        <circle cx="240" cy="375" r="12" stroke="currentColor" strokeWidth="3" fill="none" />
+        <rect x="228" y="349" width="22" height="8" rx="3" stroke="currentColor" strokeWidth="3" fill="none" />
       </g>
 
-      {/* Chat bubble — right lower */}
+      {/* Chat bubble — lower right of orbit */}
       <g className="fi-6" opacity="0.25">
         <path
-          d="M285 350 Q285 333,302 333 L358 333 Q375 333,375 350 L375 368 Q375 385,358 385 L328 385 L316 396 L320 385 L302 385 Q285 385,285 368Z"
+          d="M318 372 Q318 355,335 355 L382 355 Q399 355,399 372 L399 390 Q399 407,382 407 L356 407 L344 418 L348 407 L335 407 Q318 407,318 390Z"
           stroke="currentColor" strokeWidth="3" fill="none"
         />
-        <line x1="302" y1="350" x2="352" y2="350" stroke="currentColor" strokeWidth="2.5" />
-        <line x1="302" y1="362" x2="340" y2="362" stroke="currentColor" strokeWidth="2.5" />
+        <line x1="335" y1="372" x2="376" y2="372" stroke="currentColor" strokeWidth="2.5" />
+        <line x1="335" y1="384" x2="365" y2="384" stroke="currentColor" strokeWidth="2.5" />
       </g>
 
       {/* Gear — bottom center */}
       <g className="fi-5" opacity="0.25">
-        <g transform="translate(210,450)" style={{ animation: "iconSpin 10s linear infinite", transformOrigin: "0 0" }}>
+        <g transform="translate(300,462)" style={{ animation: "iconSpin 10s linear infinite", transformOrigin: "0 0" }}>
           <circle r="18" stroke="currentColor" strokeWidth="3" fill="none" />
           <circle r="7" stroke="currentColor" strokeWidth="2" fill="none" />
           {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
@@ -90,11 +93,11 @@ export default function FloatingIcons({ className = "" }: { className?: string }
         </g>
       </g>
 
-      {/* Target/bullseye — bottom right */}
+      {/* Target/bullseye — upper arc */}
       <g className="fi-1" opacity="0.25">
-        <circle cx="350" cy="445" r="22" stroke="currentColor" strokeWidth="2.5" fill="none" />
-        <circle cx="350" cy="445" r="12" stroke="currentColor" strokeWidth="2.5" fill="none" />
-        <circle cx="350" cy="445" r="4" fill="currentColor" opacity="0.6" />
+        <circle cx="316" cy="96" r="22" stroke="currentColor" strokeWidth="2.5" fill="none" />
+        <circle cx="316" cy="96" r="12" stroke="currentColor" strokeWidth="2.5" fill="none" />
+        <circle cx="316" cy="96" r="4" fill="currentColor" opacity="0.6" />
       </g>
     </svg>
   );
