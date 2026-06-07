@@ -179,14 +179,14 @@ export default function ServicesSection() {
           </h2>
         </div>
 
-        <div className="flex justify-center gap-2 sm:gap-3 mb-16">
+        <div className="flex gap-2 sm:gap-3 mb-16 overflow-x-auto sm:justify-center pb-1 -mx-6 px-6 sm:mx-0 sm:px-0 scrollbar-hide">
           {services.map((service, i) => (
             <button
               key={service.key}
               onClick={() => goToService(i)}
               className={`
-                relative flex items-center gap-2 px-4 sm:px-6 py-3 rounded-full font-semibold text-sm sm:text-base
-                transition-all duration-300 overflow-hidden
+                relative flex shrink-0 items-center gap-2 px-4 sm:px-6 py-3 rounded-full font-semibold text-sm sm:text-base
+                transition-all duration-300 overflow-hidden whitespace-nowrap
                 ${
                   i === activeIndex
                     ? "text-white shadow-lg scale-105"

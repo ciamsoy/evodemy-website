@@ -86,6 +86,10 @@ button:active, a[class*="rounded"]:active {
   transform: scale(0.97);
 }
 
+/* ── Hide scrollbar (used on horizontal tab row) ── */
+.scrollbar-hide { scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
 /* ── Reduced motion: respect user preference ── */
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
