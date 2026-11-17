@@ -164,10 +164,15 @@
     },
     "contact": {
       "title": "9. Hubungi Kami",
-      "body": "Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini atau cara kami menangani data pribadi Anda, silakan hubungi kami melalui WhatsApp atau kirim email ke hello@evodemy.com. Kami siap membantu."
+      "body": "Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini atau cara kami menangani data pribadi Anda, silakan hubungi kami melalui WhatsApp atau kirim email ke contact@evodemy.id. Kami siap membantu."
     }
   },
   "footer": {
+    "email": "Email",
+    "emailAddress": "contact@evodemy.id",
+    "companyName": "PT EVODEMY DIGITAL MEDIA",
+    "alternatePhone": "Telepon alternatif",
+    "alternatePhoneNumber": "081 8050 23578",
     "rights": "Hak cipta dilindungi.",
     "instagram": "Instagram",
     "whatsapp": "WhatsApp",

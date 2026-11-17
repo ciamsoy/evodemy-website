@@ -164,10 +164,15 @@
     },
     "contact": {
       "title": "9. Contact Us",
-      "body": "If you have any questions about this Privacy Policy or how we handle your personal data, please reach out to us via WhatsApp or send an email to hello@evodemy.com. We're happy to help."
+      "body": "If you have any questions about this Privacy Policy or how we handle your personal data, please reach out to us via WhatsApp or send an email to contact@evodemy.id. We're happy to help."
     }
   },
   "footer": {
+    "email": "Email",
+    "emailAddress": "contact@evodemy.id",
+    "companyName": "PT EVODEMY DIGITAL MEDIA",
+    "alternatePhone": "Alternate phone",
+    "alternatePhoneNumber": "081 8050 23578",
     "rights": "All rights reserved.",
     "instagram": "Instagram",
     "whatsapp": "WhatsApp",

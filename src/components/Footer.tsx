@@ -17,6 +17,9 @@ export default function Footer() {
               height={82}
               className="w-40"
             />
+            <p className="text-sm font-semibold text-white/80 max-w-xs">
+              {t("companyName")}
+            </p>
             <p className="text-sm text-white/50 max-w-xs">
               Digital Advertising Agency — Surabaya, Indonesia
             </p>
@@ -43,6 +46,18 @@ export default function Footer() {
               className="hover:text-white transition-colors"
             >
               {t("whatsapp")}: +62 821-2221-1935
+            </a>
+            <a
+              href="tel:+6281805023578"
+              className="hover:text-white transition-colors"
+            >
+              {t("alternatePhone")}: {t("alternatePhoneNumber")}
+            </a>
+            <a
+              href="mailto:contact@evodemy.id"
+              className="hover:text-white transition-colors"
+            >
+              {t("email")}: {t("emailAddress")}
             </a>
           </div>
         </div>
