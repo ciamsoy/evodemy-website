@@ -48,12 +48,6 @@ export default function Footer() {
               {t("whatsapp")}: +62 821-2221-1935
             </a>
             <a
-              href="tel:+6281805023578"
-              className="hover:text-white transition-colors"
-            >
-              {t("alternatePhone")}: {t("alternatePhoneNumber")}
-            </a>
-            <a
               href="mailto:contact@evodemy.id"
               className="hover:text-white transition-colors"
             >
